@@ -9,3 +9,4 @@ py7zr
 python-dotenv
 jupyter
 pytest
+joblib

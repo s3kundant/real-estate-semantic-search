@@ -1,0 +1,29 @@
+{
+    "algorithm": "TF-IDF",
+    "similarity": "cosine",
+    "documents_count": 9998,
+    "vocabulary_size": 60000,
+    "matrix_shape": [
+        9998,
+        60000
+    ],
+    "nonzero_elements": 1547548,
+    "density_percent": 0.2579762619190505,
+    "sparsity_percent": 99.74202373808096,
+    "matrix_dtype": "float32",
+    "matrix_size_bytes": 12420380,
+    "index_size_bytes": 7593087,
+    "build_time_seconds": 0.8752264170034323,
+    "documents_sha256": "02ab1a9e3a4725ffb60a976a1345972d524fd4b072e37f13368d8df38a6de6e7",
+    "parameters": {
+        "ngram_range": [
+            1,
+            2
+        ],
+        "max_features": 60000,
+        "min_df": 1,
+        "sublinear_tf": true,
+        "norm": "l2",
+        "lowercase": true
+    }
+}
