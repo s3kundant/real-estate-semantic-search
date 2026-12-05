@@ -1,0 +1,1576 @@
+cityname,count,percent
+Austin,523,5.2299999999999995
+Dallas,216,2.16
+Houston,186,1.8599999999999999
+San Antonio,182,1.82
+Los Angeles,165,1.6500000000000001
+Chicago,148,1.48
+Madison,121,1.21
+Portland,113,1.13
+Denver,105,1.05
+San Francisco,104,1.04
+Kansas City,100,1.0
+Arlington,90,0.8999999999999999
+Seattle,87,0.8699999999999999
+Cincinnati,86,0.86
+Washington,84,0.84
+Las Vegas,81,0.8099999999999999
+Colorado Springs,81,0.8099999999999999
+Missing,77,0.77
+Omaha,75,0.75
+Raleigh,74,0.74
+Ames,73,0.73
+Marietta,64,0.64
+Minneapolis,64,0.64
+Milwaukee,64,0.64
+Bloomington,61,0.61
+West Lafayette,60,0.6
+Columbia,55,0.5499999999999999
+Phoenix,52,0.52
+Saint Louis,52,0.52
+Champaign,51,0.51
+San Diego,51,0.51
+Oklahoma City,51,0.51
+Atlanta,49,0.49
+Euless,49,0.49
+Pittsburgh,48,0.48
+Charlotte,47,0.47000000000000003
+Springfield,46,0.45999999999999996
+Pasadena,46,0.45999999999999996
+Philadelphia,44,0.44
+Sioux Falls,43,0.43
+Norman,40,0.4
+Columbus,39,0.38999999999999996
+Minot,39,0.38999999999999996
+Jersey City,39,0.38999999999999996
+Edmond,39,0.38999999999999996
+Bellevue,38,0.38
+Long Beach,38,0.38
+Kent,38,0.38
+Durham,38,0.38
+Renton,38,0.38
+Tampa,37,0.37
+Anchorage,37,0.37
+Baltimore,36,0.36
+Round Rock,35,0.35000000000000003
+Salt Lake City,35,0.35000000000000003
+Lafayette,34,0.33999999999999997
+Orlando,34,0.33999999999999997
+Lynnwood,34,0.33999999999999997
+Kirkland,33,0.33
+Manchester,33,0.33
+Lexington,32,0.32
+Indianapolis,31,0.31
+Greensboro,31,0.31
+Lawrenceville,31,0.31
+Baton Rouge,30,0.3
+Grand Forks,29,0.29
+Silver Spring,29,0.29
+Vancouver,28,0.27999999999999997
+Cleveland,27,0.27
+Boston,27,0.27
+Dayton,27,0.27
+Bedford,27,0.27
+Glen Burnie,26,0.26
+Nashville,24,0.24
+Urbana,24,0.24
+New London,24,0.24
+Alpharetta,24,0.24
+Tucson,23,0.22999999999999998
+Decatur,23,0.22999999999999998
+Oakland,23,0.22999999999999998
+Laurel,23,0.22999999999999998
+Norfolk,23,0.22999999999999998
+Hanover,23,0.22999999999999998
+Apex,23,0.22999999999999998
+Cary,23,0.22999999999999998
+Ann Arbor,22,0.22
+Tulsa,22,0.22
+Sarasota,21,0.21
+Toledo,21,0.21
+Richmond,21,0.21
+Mansfield,21,0.21
+Issaquah,21,0.21
+San Marcos,20,0.2
+Jacksonville,20,0.2
+Clayton,20,0.2
+Saint Paul,20,0.2
+Ellicott City,20,0.2
+Reno,19,0.19
+Lubbock,19,0.19
+Bothell,19,0.19
+Maple Valley,19,0.19
+Tallahassee,18,0.18
+Anaheim,18,0.18
+Lakewood,18,0.18
+Des Moines,18,0.18
+Roswell,18,0.18
+Lincoln,18,0.18
+Lawrence,18,0.18
+Plainsboro,18,0.18
+Princeton,18,0.18
+Spring,17,0.16999999999999998
+Aurora,17,0.16999999999999998
+Hyattsville,17,0.16999999999999998
+Fort Collins,17,0.16999999999999998
+Georgetown,17,0.16999999999999998
+Smyrna,17,0.16999999999999998
+Glendale,17,0.16999999999999998
+Pflugerville,17,0.16999999999999998
+Orange,17,0.16999999999999998
+Concord,16,0.16
+Gaithersburg,16,0.16
+Santa Monica,16,0.16
+Tuscaloosa,16,0.16
+Lithonia,16,0.16
+Morrisville,16,0.16
+San Jose,15,0.15
+Saint Louis Park,15,0.15
+Fayetteville,15,0.15
+Boise,15,0.15
+Rockville,15,0.15
+Fort Worth,15,0.15
+Redmond,15,0.15
+New Braunfels,15,0.15
+Monroeville,15,0.15
+Alexandria,14,0.13999999999999999
+Miami,14,0.13999999999999999
+Detroit,14,0.13999999999999999
+Coraopolis,14,0.13999999999999999
+Tyler,13,0.13
+Rochester,13,0.13
+Midland,13,0.13
+Fargo,13,0.13
+Suwanee,13,0.13
+Humble,13,0.13
+Virginia Beach,13,0.13
+Albuquerque,12,0.12
+Cedar Falls,12,0.12
+Newport News,12,0.12
+Forest Lake,12,0.12
+Greenville,12,0.12
+Milford,12,0.12
+Hackensack,12,0.12
+Overland Park,12,0.12
+Plymouth,12,0.12
+Burlington,12,0.12
+Federal Way,12,0.12
+Randallstown,12,0.12
+West New York,12,0.12
+Saint Petersburg,11,0.11
+Owings Mills,11,0.11
+Saint George,11,0.11
+West Hollywood,11,0.11
+Everett,11,0.11
+Davenport,11,0.11
+Bismarck,11,0.11
+Longview,11,0.11
+Chapel Hill,11,0.11
+Hartford,11,0.11
+Cherry Hill,11,0.11
+Cedar Park,11,0.11
+West Des Moines,11,0.11
+Odenton,11,0.11
+Grapevine,11,0.11
+Winston Salem,11,0.11
+Azle,11,0.11
+Cumming,11,0.11
+Mandan,11,0.11
+Monroe,11,0.11
+Manhattan,10,0.1
+Memphis,10,0.1
+Bellingham,10,0.1
+Sacramento,10,0.1
+Kyle,10,0.1
+Redondo Beach,10,0.1
+Auburn,10,0.1
+Shreveport,10,0.1
+Cambridge,10,0.1
+Medford,10,0.1
+Wichita,10,0.1
+Kissimmee,10,0.1
+Hampton,10,0.1
+Chesapeake,10,0.1
+Flanders,10,0.1
+Franklin,10,0.1
+Irmo,10,0.1
+North Hollywood,9,0.09
+Woodbridge,9,0.09
+Loveland,9,0.09
+Palo Alto,9,0.09
+Chattanooga,9,0.09
+Amarillo,9,0.09
+Berkeley,9,0.09
+Fort Lauderdale,9,0.09
+Plano,9,0.09
+Grand Rapids,9,0.09
+Odessa,9,0.09
+Big Rapids,9,0.09
+Little Rock,9,0.09
+Mountlake Terrace,9,0.09
+Fond Du Lac,9,0.09
+Frederick,9,0.09
+Yukon,9,0.09
+Clarkston,9,0.09
+Mebane,9,0.09
+Sammamish,9,0.09
+Trenton,9,0.09
+Cockeysville,9,0.09
+Macon,9,0.09
+Henderson,9,0.09
+Brandon,9,0.09
+Fort Smith,9,0.09
+Venice,8,0.08
+Torrance,8,0.08
+Riverside,8,0.08
+Salem,8,0.08
+Antioch,8,0.08
+Tempe,8,0.08
+Spokane,8,0.08
+Portsmouth,8,0.08
+Longmont,8,0.08
+Birmingham,8,0.08
+Bradenton,8,0.08
+Ypsilanti,8,0.08
+Denton,8,0.08
+South Weymouth,8,0.08
+Nashua,8,0.08
+Oaklyn,8,0.08
+Coronado,8,0.08
+Edmonds,8,0.08
+Homestead,8,0.08
+Charleston,8,0.08
+Mount Laurel,8,0.08
+East Hartford,8,0.08
+Corvallis,8,0.08
+Burleson,8,0.08
+Westminster,7,0.06999999999999999
+Boulder,7,0.06999999999999999
+Knoxville,7,0.06999999999999999
+Somerville,7,0.06999999999999999
+Port Arthur,7,0.06999999999999999
+Bremerton,7,0.06999999999999999
+Buffalo,7,0.06999999999999999
+Fremont,7,0.06999999999999999
+Brea,7,0.06999999999999999
+Minnetonka,7,0.06999999999999999
+Richardson,7,0.06999999999999999
+Beachwood,7,0.06999999999999999
+Eden Prairie,7,0.06999999999999999
+Leander,7,0.06999999999999999
+Mission,7,0.06999999999999999
+Texarkana,7,0.06999999999999999
+Eagan,7,0.06999999999999999
+Norwalk,7,0.06999999999999999
+Kenmore,7,0.06999999999999999
+Beaverton,7,0.06999999999999999
+Stoughton,7,0.06999999999999999
+Mooresville,7,0.06999999999999999
+Waterloo,7,0.06999999999999999
+Louisville,7,0.06999999999999999
+Saint Cloud,7,0.06999999999999999
+Elizabeth,7,0.06999999999999999
+Beverly Hills,7,0.06999999999999999
+Hillsborough,7,0.06999999999999999
+Lilburn,7,0.06999999999999999
+Douglasville,7,0.06999999999999999
+Evansville,6,0.06
+Riverview,6,0.06
+Gastonia,6,0.06
+Marina Del Rey,6,0.06
+Arvada,6,0.06
+Seal Beach,6,0.06
+Grand Junction,6,0.06
+Chevy Chase,6,0.06
+Gainesville,6,0.06
+East Orange,6,0.06
+New Brunswick,6,0.06
+Providence,6,0.06
+La Mesa,6,0.06
+Peoria,6,0.06
+Winter Park,6,0.06
+Valley Village,6,0.06
+Honolulu,6,0.06
+Pico Rivera,6,0.06
+Fairfax,6,0.06
+Abilene,6,0.06
+Sugar Land,6,0.06
+Walnut Creek,6,0.06
+Independence,6,0.06
+Mercer Island,6,0.06
+Verona,6,0.06
+Lansing,6,0.06
+Livermore,6,0.06
+Troy,6,0.06
+Henrico,6,0.06
+Maple Shade,6,0.06
+Knightdale,6,0.06
+Edina,6,0.06
+Brookfield,6,0.06
+Bryan,6,0.06
+Lebanon,6,0.06
+Sherman Oaks,6,0.06
+Kokomo,6,0.06
+Johnston,6,0.06
+North Bergen,6,0.06
+Cypress,6,0.06
+Washington Township,6,0.06
+Plainfield,6,0.06
+Woodbury,6,0.06
+Edgewater,6,0.06
+Budd Lake,6,0.06
+Clementon,6,0.06
+Windermere,6,0.06
+Altoona,6,0.06
+Fulton,6,0.06
+Yorktown,6,0.06
+Dublin,6,0.06
+Kernersville,6,0.06
+Snellville,6,0.06
+Littleton,5,0.05
+Woodland Hills,5,0.05
+Chula Vista,5,0.05
+Broomfield,5,0.05
+Englewood,5,0.05
+Converse,5,0.05
+Scottsdale,5,0.05
+Frankfort,5,0.05
+San Leandro,5,0.05
+Oakdale,5,0.05
+Iowa City,5,0.05
+Linthicum Heights,5,0.05
+Lees Summit,5,0.05
+Tacoma,5,0.05
+Thornton,5,0.05
+Hillsboro,5,0.05
+Evanston,5,0.05
+Belleville,5,0.05
+Weymouth,5,0.05
+Mesa,5,0.05
+Saint Joseph,5,0.05
+Bethesda,5,0.05
+Upland,5,0.05
+East Lansing,5,0.05
+Urbandale,5,0.05
+Saginaw,5,0.05
+Elyria,5,0.05
+Anderson,5,0.05
+Bladensburg,5,0.05
+Kingsport,5,0.05
+Greenbelt,5,0.05
+Jonesboro,5,0.05
+Florence,5,0.05
+Blue Springs,5,0.05
+Parsippany,5,0.05
+Rapid City,5,0.05
+Newton,5,0.05
+Sandy,5,0.05
+Middletown,5,0.05
+Fort Washington,5,0.05
+Olathe,5,0.05
+Elkridge,5,0.05
+Chelsea,5,0.05
+Blacksburg,5,0.05
+Lenexa,5,0.05
+Royal Oak,5,0.05
+Jackson,5,0.05
+Wayne,5,0.05
+Clermont,5,0.05
+Montclair,5,0.05
+Fort Lee,5,0.05
+Arcadia,5,0.05
+Suitland,5,0.05
+Reisterstown,5,0.05
+Pahrump,5,0.05
+Florham Park,5,0.05
+Bloomingdale,5,0.05
+Oxford,5,0.05
+Encinitas,5,0.05
+Riverton,5,0.05
+Fall River,5,0.05
+Mesquite,5,0.05
+Manassas,4,0.04
+Germantown,4,0.04
+Centennial,4,0.04
+Spring Hill,4,0.04
+Lowell,4,0.04
+Bridgeport,4,0.04
+Hamden,4,0.04
+Pembroke Pines,4,0.04
+Gresham,4,0.04
+Woodinville,4,0.04
+College Station,4,0.04
+Carbondale,4,0.04
+Eugene,4,0.04
+Petersburg,4,0.04
+Wharton,4,0.04
+Carlsbad,4,0.04
+New Rochelle,4,0.04
+Greeley,4,0.04
+Sun Prairie,4,0.04
+New Kensington,4,0.04
+Norwich,4,0.04
+Brighton,4,0.04
+Golden Valley,4,0.04
+Yakima,4,0.04
+Green Bay,4,0.04
+Prairie Village,4,0.04
+Springdale,4,0.04
+Windsor,4,0.04
+Golden,4,0.04
+Dover,4,0.04
+Lake Worth,4,0.04
+Harlingen,4,0.04
+Charlestown,4,0.04
+Sterling Heights,4,0.04
+Derwood,4,0.04
+Whittier,4,0.04
+Baytown,4,0.04
+Wilmington,4,0.04
+Kalamazoo,4,0.04
+Oceanside,4,0.04
+Somerdale,4,0.04
+Shawnee,4,0.04
+Hawthorne,4,0.04
+Lynchburg,4,0.04
+Princeton Junction,4,0.04
+Wasilla,4,0.04
+Bakersfield,4,0.04
+Belmont,4,0.04
+Santa Rosa,4,0.04
+Crofton,4,0.04
+Mckeesport,4,0.04
+Harrison,4,0.04
+San Ramon,4,0.04
+Canton,4,0.04
+Dalton,4,0.04
+Oxnard,4,0.04
+Mount Holly,4,0.04
+Galveston,4,0.04
+Zachary,4,0.04
+Inglewood,4,0.04
+Buena Park,4,0.04
+Winter Garden,4,0.04
+Miami Beach,4,0.04
+Harrisburg,4,0.04
+Rogers,4,0.04
+High Point,4,0.04
+Neptune City,4,0.04
+Edwardsville,4,0.04
+Encino,4,0.04
+Bend,4,0.04
+Blackwood,4,0.04
+Bel Air,4,0.04
+Mequon,4,0.04
+Tipp City,4,0.04
+Auburn Hills,4,0.04
+Matthews,4,0.04
+Fallston,4,0.04
+Aliquippa,4,0.04
+Irondale,4,0.04
+Vallejo,3,0.03
+Waldorf,3,0.03
+Andover,3,0.03
+Naples,3,0.03
+Fountain,3,0.03
+Longwood,3,0.03
+Port Saint Lucie,3,0.03
+Hiram,3,0.03
+Santa Cruz,3,0.03
+Clarksville,3,0.03
+Corona Del Mar,3,0.03
+Gilbert,3,0.03
+Oxon Hill,3,0.03
+Monrovia,3,0.03
+Farmington,3,0.03
+Brooklyn,3,0.03
+Ogden,3,0.03
+Shorewood,3,0.03
+Syracuse,3,0.03
+West Hartford,3,0.03
+Wauwatosa,3,0.03
+Framingham,3,0.03
+Albany,3,0.03
+New Haven,3,0.03
+Corpus Christi,3,0.03
+East Grand Forks,3,0.03
+Fitchburg,3,0.03
+Forest Grove,3,0.03
+Hasbrouck Heights,3,0.03
+Ridgewood,3,0.03
+Lewisville,3,0.03
+Union City,3,0.03
+Clinton,3,0.03
+San Luis Obispo,3,0.03
+Ellensburg,3,0.03
+Groton,3,0.03
+Flagstaff,3,0.03
+Danbury,3,0.03
+Tigard,3,0.03
+Moorhead,3,0.03
+West Allis,3,0.03
+Saratoga Springs,3,0.03
+Fort Myers,3,0.03
+Euclid,3,0.03
+Spokane Valley,3,0.03
+Corona,3,0.03
+Rahway,3,0.03
+Sparks,3,0.03
+Tuckerton,3,0.03
+Sault Sainte Marie,3,0.03
+Moreno Valley,3,0.03
+Westfield,3,0.03
+Somersworth,3,0.03
+Hamilton,3,0.03
+Marshall,3,0.03
+Ruston,3,0.03
+Bentonville,3,0.03
+Reston,3,0.03
+Mountain View,3,0.03
+West Palm Beach,3,0.03
+Ventura,3,0.03
+Beaver Dam,3,0.03
+Lutherville Timonium,3,0.03
+Universal City,3,0.03
+Sunnyvale,3,0.03
+Lexington Park,3,0.03
+Hoboken,3,0.03
+Brooklyn Center,3,0.03
+Hopkins,3,0.03
+Valdosta,3,0.03
+Fairborn,3,0.03
+Paducah,3,0.03
+Fullerton,3,0.03
+Katy,3,0.03
+Milledgeville,3,0.03
+Maumee,3,0.03
+Tomball,3,0.03
+Herndon,3,0.03
+Battle Creek,3,0.03
+Topeka,3,0.03
+Presto,3,0.03
+College Park,3,0.03
+Oregon City,3,0.03
+Lyndhurst,3,0.03
+Santa Barbara,3,0.03
+Santa Clara,3,0.03
+Westwood,3,0.03
+Woburn,3,0.03
+Bridgewater,3,0.03
+Garland,3,0.03
+Savannah,3,0.03
+New York,3,0.03
+Sterling,3,0.03
+Kenosha,3,0.03
+West Haven,3,0.03
+Lufkin,3,0.03
+Midlothian,3,0.03
+Farmers Branch,3,0.03
+Placentia,3,0.03
+Mason,3,0.03
+San Mateo,3,0.03
+Taylorsville,3,0.03
+Wichita Falls,3,0.03
+District Heights,3,0.03
+Findlay,3,0.03
+Huntington Beach,3,0.03
+La Habra,3,0.03
+El Paso,3,0.03
+Pontiac,3,0.03
+New Bedford,3,0.03
+Apopka,3,0.03
+Burnsville,3,0.03
+East Rutherford,3,0.03
+Allston,3,0.03
+Palm Harbor,3,0.03
+North Las Vegas,3,0.03
+Malden,3,0.03
+Lake Charles,3,0.03
+Rolla,3,0.03
+Bowie,3,0.03
+Newark,3,0.03
+Jamestown,3,0.03
+Brockton,3,0.03
+Asheville,3,0.03
+Muncie,3,0.03
+Roanoke,3,0.03
+Moncure,3,0.03
+Shaker Heights,3,0.03
+West Columbia,3,0.03
+Conway,3,0.03
+Culver City,3,0.03
+La Vista,3,0.03
+Vista,3,0.03
+Fort Walton Beach,3,0.03
+Kailua,3,0.03
+Perry Hall,3,0.03
+North Port,3,0.03
+Arnold,3,0.03
+Fairfield,3,0.03
+Appleton,3,0.03
+South Burlington,3,0.03
+Hampshire,3,0.03
+Miamisburg,3,0.03
+Ruskin,3,0.03
+Northridge,3,0.03
+Goldsboro,3,0.03
+Missoula,3,0.03
+Norwood,3,0.03
+South Plainfield,3,0.03
+Ripon,3,0.03
+Clairton,3,0.03
+Gouverneur,3,0.03
+Braintree,3,0.03
+Burtonsville,3,0.03
+Bloomfield,3,0.03
+Absecon,3,0.03
+Brunswick,3,0.03
+Hattiesburg,3,0.03
+Moore,3,0.03
+Greenwood,3,0.03
+Tea,3,0.03
+Calera,3,0.03
+Cedar Hill,3,0.03
+Junction City,3,0.03
+Lancaster,3,0.03
+Murfreesboro,3,0.03
+Loganville,3,0.03
+Christiansburg,3,0.03
+Stafford,3,0.03
+New Bern,2,0.02
+Brentwood,2,0.02
+San Rafael,2,0.02
+San Pablo,2,0.02
+Thousand Oaks,2,0.02
+Fort Lupton,2,0.02
+Joppa,2,0.02
+Potomac,2,0.02
+Coon Rapids,2,0.02
+Dunwoody,2,0.02
+Ramsey,2,0.02
+Stockbridge,2,0.02
+Stratford,2,0.02
+San Pedro,2,0.02
+Commerce,2,0.02
+Akron,2,0.02
+Sausalito,2,0.02
+Fontana,2,0.02
+North Kansas City,2,0.02
+Elizabethtown,2,0.02
+Pampa,2,0.02
+Upper Darby,2,0.02
+Waukesha,2,0.02
+Somerset,2,0.02
+Santee,2,0.02
+Hayward,2,0.02
+El Cajon,2,0.02
+Londonderry,2,0.02
+West Linn,2,0.02
+Altamonte Springs,2,0.02
+Silverton,2,0.02
+Mobile,2,0.02
+Kearny,2,0.02
+Lone Tree,2,0.02
+Menomonee Falls,2,0.02
+Duarte,2,0.02
+Beloit,2,0.02
+Eagle River,2,0.02
+La Verne,2,0.02
+Stone Mountain,2,0.02
+Bowling Green,2,0.02
+Sioux City,2,0.02
+Cordova,2,0.02
+Pierre,2,0.02
+Carrboro,2,0.02
+Fenton,2,0.02
+Ferndale,2,0.02
+Villa Park,2,0.02
+Elkhorn,2,0.02
+Highland,2,0.02
+Elmwood Park,2,0.02
+Rancho Palos Verdes,2,0.02
+Cliffside Park,2,0.02
+Cheney,2,0.02
+Boone,2,0.02
+Grandview,2,0.02
+Shelby Township,2,0.02
+Rocky Mount,2,0.02
+Millburn,2,0.02
+Canyon Lake,2,0.02
+Warsaw,2,0.02
+Mount Rainier,2,0.02
+Bettendorf,2,0.02
+Broadview Heights,2,0.02
+Sartell,2,0.02
+Lutz,2,0.02
+Dubuque,2,0.02
+Bellmawr,2,0.02
+Eatontown,2,0.02
+League City,2,0.02
+Murray,2,0.02
+Cedar Rapids,2,0.02
+Delafield,2,0.02
+Nixa,2,0.02
+Johnson City,2,0.02
+West Saint Paul,2,0.02
+Casar,2,0.02
+Pearland,2,0.02
+Kennesaw,2,0.02
+Bainbridge Island,2,0.02
+San Bernardino,2,0.02
+Grimes,2,0.02
+West Bend,2,0.02
+Duluth,2,0.02
+Schenectady,2,0.02
+Willoughby,2,0.02
+Temple Hills,2,0.02
+Carbon Cliff,2,0.02
+Van Nuys,2,0.02
+Nacogdoches,2,0.02
+White Plains,2,0.02
+Doral,2,0.02
+Playa Del Rey,2,0.02
+Revere,2,0.02
+Larchmont,2,0.02
+Glastonbury,2,0.02
+Aloha,2,0.02
+Hemet,2,0.02
+University Place,2,0.02
+Carrollton,2,0.02
+Kingwood,2,0.02
+Bostic,2,0.02
+Bath,2,0.02
+Norcross,2,0.02
+Holly Springs,2,0.02
+Greenfield,2,0.02
+Yonkers,2,0.02
+Midvale,2,0.02
+North Richland Hills,2,0.02
+Keene,2,0.02
+Coventry,2,0.02
+Vadnais Heights,2,0.02
+Janesville,2,0.02
+Port Chester,2,0.02
+Downey,2,0.02
+Port Richey,2,0.02
+Garden Grove,2,0.02
+Towson,2,0.02
+Vacaville,2,0.02
+Canoga Park,2,0.02
+Wakefield,2,0.02
+Pleasanton,2,0.02
+Broadway,2,0.02
+Bossier City,2,0.02
+Covington,2,0.02
+North Royalton,2,0.02
+Middleton,2,0.02
+Happy Valley,2,0.02
+Riverdale,2,0.02
+Neenah,2,0.02
+Camarillo,2,0.02
+Leawood,2,0.02
+Missouri City,2,0.02
+Hartland,2,0.02
+Mundelein,2,0.02
+Lakeville,2,0.02
+Woodstock,2,0.02
+Stow,2,0.02
+Troutdale,2,0.02
+Medina,2,0.02
+Hilliard,2,0.02
+Harrison Township,2,0.02
+Folsom,2,0.02
+San Juan Capistrano,2,0.02
+Needham Heights,2,0.02
+Hollywood,2,0.02
+Winooski,2,0.02
+Taunton,2,0.02
+Dexter,2,0.02
+Broken Arrow,2,0.02
+Carmel,2,0.02
+Dumas,2,0.02
+Annapolis,2,0.02
+West Long Branch,2,0.02
+Ocala,2,0.02
+Irving,2,0.02
+Bozeman,2,0.02
+State College,2,0.02
+Buford,2,0.02
+Clarksburg,2,0.02
+Goodlettsville,2,0.02
+Melrose,2,0.02
+Hixson,2,0.02
+Long Branch,2,0.02
+Escondido,2,0.02
+Spring Park,2,0.02
+Pikesville,2,0.02
+Gladstone,2,0.02
+Middlesex,2,0.02
+Liberty Hill,2,0.02
+Southfield,2,0.02
+Orem,2,0.02
+Cottage Grove,2,0.02
+Marlton,2,0.02
+Weslaco,2,0.02
+Attleboro,2,0.02
+Pendleton,2,0.02
+Harvey,2,0.02
+La Jolla,2,0.02
+Williamstown,2,0.02
+Manson,2,0.02
+Pensacola,2,0.02
+Oak Island,2,0.02
+Delaware,2,0.02
+Gretna,2,0.02
+Hickory,2,0.02
+Natchitoches,2,0.02
+Downers Grove,2,0.02
+Reading,2,0.02
+Anniston,2,0.02
+Edgewood,2,0.02
+Battle Ground,2,0.02
+Aberdeen,2,0.02
+Clinton Township,2,0.02
+Mukwonago,2,0.02
+Roseland,2,0.02
+Schofield,2,0.02
+Centreville,2,0.02
+Palm Coast,2,0.02
+Snoqualmie,2,0.02
+Milwaukie,2,0.02
+Newberg,2,0.02
+Beltsville,2,0.02
+Addison,2,0.02
+Cedar Knolls,2,0.02
+Newcastle,2,0.02
+Waverly,2,0.02
+Sheboygan,2,0.02
+Weatherford,2,0.02
+Sour Lake,2,0.02
+Micro,2,0.02
+Cliffwood,2,0.02
+Oakland Township,2,0.02
+Newton Highlands,2,0.02
+Glassboro,2,0.02
+Union,2,0.02
+Upper Marlboro,2,0.02
+West Chester,2,0.02
+Brick,2,0.02
+Charlottesville,2,0.02
+Fernandina Beach,2,0.02
+Porter,2,0.02
+Noblesville,2,0.02
+Bethlehem,2,0.02
+Bastrop,2,0.02
+Hendersonville,2,0.02
+Lake Orion,2,0.02
+San Clemente,2,0.02
+Elgin,2,0.02
+Gardendale,2,0.02
+Yorkville,2,0.02
+Huntersville,2,0.02
+Rancho Santa Margarita,2,0.02
+Crosby,2,0.02
+Ladera Ranch,2,0.02
+Benton,2,0.02
+Taylor,2,0.02
+Cape Girardeau,2,0.02
+Ridgefield,2,0.02
+Surprise,2,0.02
+Ivins,2,0.02
+Mustang,2,0.02
+Castle Rock,2,0.02
+Saint Augustine,2,0.02
+Hurricane,2,0.02
+Orinda,2,0.02
+Camby,2,0.02
+Huntsville,2,0.02
+Glenn Heights,2,0.02
+Langley,2,0.02
+Irvine,2,0.02
+Fuquay Varina,2,0.02
+Montecito,2,0.02
+Monument,2,0.02
+Elk Grove,2,0.02
+Wimauma,1,0.01
+Pacifica,1,0.01
+Studio City,1,0.01
+Moorpark,1,0.01
+Lake Balboa,1,0.01
+North Potomac,1,0.01
+Burke,1,0.01
+Wilton,1,0.01
+Medford Lakes,1,0.01
+Highlands Ranch,1,0.01
+La Puente,1,0.01
+Commerce City,1,0.01
+Lorton,1,0.01
+Deltona,1,0.01
+Lodi,1,0.01
+Parker,1,0.01
+Bear,1,0.01
+Hummelstown,1,0.01
+Apache Junction,1,0.01
+Summit,1,0.01
+Chiefland,1,0.01
+Surfside Beach,1,0.01
+Houghton,1,0.01
+New Canton,1,0.01
+Vero Beach,1,0.01
+Coatesville,1,0.01
+Winter Springs,1,0.01
+Little River,1,0.01
+Bacliff,1,0.01
+Paulden,1,0.01
+Mount Airy,1,0.01
+Wesley Chapel,1,0.01
+Tiverton,1,0.01
+Lakeland,1,0.01
+Wausau,1,0.01
+Haverhill,1,0.01
+Westerville,1,0.01
+Cumberland,1,0.01
+North Muskegon,1,0.01
+Alvin,1,0.01
+Edgerton,1,0.01
+Cerritos,1,0.01
+Central City,1,0.01
+Castle Hills,1,0.01
+Dania Beach,1,0.01
+Briarwood,1,0.01
+Bellflower,1,0.01
+Newmarket,1,0.01
+Cameron,1,0.01
+North Fort Myers,1,0.01
+Youngstown,1,0.01
+Seatac,1,0.01
+Fort Belvoir,1,0.01
+Niles,1,0.01
+Camden,1,0.01
+Berrien Springs,1,0.01
+Mercedes,1,0.01
+Wilkes Barre,1,0.01
+Wenatchee,1,0.01
+Lake Oswego,1,0.01
+Oak Park,1,0.01
+Billings,1,0.01
+Flint,1,0.01
+Tustin,1,0.01
+Ashland,1,0.01
+Takoma Park,1,0.01
+Bennington,1,0.01
+Maple Heights,1,0.01
+Corsica,1,0.01
+Leonia,1,0.01
+North Miami,1,0.01
+Pawtucket,1,0.01
+Walla Walla,1,0.01
+Doylestown,1,0.01
+Ontario,1,0.01
+O Fallon,1,0.01
+Brownsburg,1,0.01
+East Boston,1,0.01
+Hermosa Beach,1,0.01
+Secane,1,0.01
+Wheaton,1,0.01
+Lima,1,0.01
+Van Buren,1,0.01
+Merrimack,1,0.01
+Port Orange,1,0.01
+West Fargo,1,0.01
+Scappoose,1,0.01
+Red Oak,1,0.01
+Storrs,1,0.01
+Westland,1,0.01
+Moses Lake,1,0.01
+Glens Falls,1,0.01
+Coulee Dam,1,0.01
+Rialto,1,0.01
+Camas,1,0.01
+Northglenn,1,0.01
+Clearwater,1,0.01
+Butner,1,0.01
+Panorama City,1,0.01
+Leon Valley,1,0.01
+Manassas Park,1,0.01
+Grand Prairie,1,0.01
+Snohomish,1,0.01
+Wilton Manors,1,0.01
+Daytona Beach,1,0.01
+Essexville,1,0.01
+Rockford,1,0.01
+Highland Park,1,0.01
+El Dorado,1,0.01
+Grand Haven,1,0.01
+North Salt Lake,1,0.01
+West Covina,1,0.01
+Sidney,1,0.01
+Alpine,1,0.01
+Worcester,1,0.01
+Coral Gables,1,0.01
+North Sioux City,1,0.01
+Waukee,1,0.01
+Pompano Beach,1,0.01
+Stockton,1,0.01
+Leesville,1,0.01
+Hales Corners,1,0.01
+Live Oak,1,0.01
+Randolph,1,0.01
+Butler,1,0.01
+Bedford Heights,1,0.01
+Piscataway,1,0.01
+Hyde Park,1,0.01
+Santa Clarita,1,0.01
+Savoy,1,0.01
+Palestine,1,0.01
+El Segundo,1,0.01
+Martinez,1,0.01
+Reseda,1,0.01
+Raynham,1,0.01
+Slc,1,0.01
+Mount Clemens,1,0.01
+Logansport,1,0.01
+Litchfield,1,0.01
+Piqua,1,0.01
+Lakeway,1,0.01
+Paragould,1,0.01
+Meridian,1,0.01
+Maitland,1,0.01
+Merriam,1,0.01
+Cleveland Heights,1,0.01
+Blanco,1,0.01
+Cleburne,1,0.01
+Mishawaka,1,0.01
+Northbrook,1,0.01
+Gulfport,1,0.01
+Port Orchard,1,0.01
+Montebello,1,0.01
+Marysville,1,0.01
+Atlantic City,1,0.01
+Manitowoc,1,0.01
+South Dartmouth,1,0.01
+Bay Saint Louis,1,0.01
+Ansonia,1,0.01
+Peru,1,0.01
+Church Hill,1,0.01
+Ozark,1,0.01
+Fountain Valley,1,0.01
+Sanford,1,0.01
+Naperville,1,0.01
+Vernon,1,0.01
+Dickinson,1,0.01
+De Soto,1,0.01
+Youngsville,1,0.01
+Mayville,1,0.01
+Brockport,1,0.01
+Artesia,1,0.01
+Linden,1,0.01
+Sunland,1,0.01
+Raymond,1,0.01
+Park Ridge,1,0.01
+Berkley,1,0.01
+Fort Pierce,1,0.01
+New Port Richey,1,0.01
+Saint Francis,1,0.01
+Slidell,1,0.01
+Metairie,1,0.01
+Winsted,1,0.01
+Owasso,1,0.01
+Glenshaw,1,0.01
+Beaumont,1,0.01
+Fort Wayne,1,0.01
+Newport Beach,1,0.01
+Fishers,1,0.01
+Selma,1,0.01
+Rancho Cucamonga,1,0.01
+Mankato,1,0.01
+East Pittsburgh,1,0.01
+Santa Fe,1,0.01
+Creedmoor,1,0.01
+South Saint Paul,1,0.01
+Menifee,1,0.01
+Ballwin,1,0.01
+Cutler Ridge,1,0.01
+Plant City,1,0.01
+Stoneham,1,0.01
+Short Hills,1,0.01
+Lake Forest Park,1,0.01
+Nevada,1,0.01
+Corunna,1,0.01
+Waynesville,1,0.01
+Canby,1,0.01
+Mahtomedi,1,0.01
+Ingleside,1,0.01
+Landover,1,0.01
+Racine,1,0.01
+Cherryville,1,0.01
+Newport,1,0.01
+Crystal,1,0.01
+Kankakee,1,0.01
+Wamego,1,0.01
+Brook Park,1,0.01
+Adelphi,1,0.01
+Novi,1,0.01
+New Orleans,1,0.01
+Pennsauken,1,0.01
+West Valley City,1,0.01
+New Brighton,1,0.01
+Mililani,1,0.01
+Rexburg,1,0.01
+Chubbuck,1,0.01
+Rosemead,1,0.01
+Stanton,1,0.01
+Westbrook,1,0.01
+Porterville,1,0.01
+Lanham,1,0.01
+Frisco,1,0.01
+Bolingbrook,1,0.01
+Media,1,0.01
+Athens,1,0.01
+Vidor,1,0.01
+West Orange,1,0.01
+Hot Springs,1,0.01
+Elkhart,1,0.01
+Poulsbo,1,0.01
+Blaine,1,0.01
+Austell,1,0.01
+New Berlin,1,0.01
+Terrell,1,0.01
+Dike,1,0.01
+Shawnee Mission,1,0.01
+Pottstown,1,0.01
+Lincoln Park,1,0.01
+Rogersville,1,0.01
+Hammond,1,0.01
+Gonzales,1,0.01
+Roselle Park,1,0.01
+Collingswood,1,0.01
+Saint Marys,1,0.01
+Fredericksburg,1,0.01
+Montgomery,1,0.01
+Watertown,1,0.01
+Warren,1,0.01
+Michigan City,1,0.01
+New Carlisle,1,0.01
+Goffstown,1,0.01
+Grand Ledge,1,0.01
+Hampstead,1,0.01
+Orland Park,1,0.01
+Pewaukee,1,0.01
+Grandview Heights,1,0.01
+Whitefish Bay,1,0.01
+Wickliffe,1,0.01
+Shenandoah,1,0.01
+Lake Elsinore,1,0.01
+Campbell,1,0.01
+Bensenville,1,0.01
+Puyallup,1,0.01
+Vandalia,1,0.01
+Giddings,1,0.01
+Mendota Heights,1,0.01
+Inver Grove Heights,1,0.01
+Cassopolis,1,0.01
+Bryn Mawr,1,0.01
+Spring Lake,1,0.01
+Rotterdam,1,0.01
+Olympia,1,0.01
+Homewood,1,0.01
+Vermilion,1,0.01
+Waukegan,1,0.01
+Pueblo,1,0.01
+Indianola,1,0.01
+Meeker,1,0.01
+Maple Rapids,1,0.01
+Raytown,1,0.01
+Methuen,1,0.01
+Anoka,1,0.01
+Chandler,1,0.01
+Coppell,1,0.01
+Lumberton,1,0.01
+Hope Mills,1,0.01
+Van Wert,1,0.01
+Spanaway,1,0.01
+Mcminnville,1,0.01
+Glenville,1,0.01
+Webster,1,0.01
+Fox Point,1,0.01
+Denville,1,0.01
+Carnegie,1,0.01
+Westchase,1,0.01
+Toluca Lake,1,0.01
+Covina,1,0.01
+Greendale,1,0.01
+Haddonfield,1,0.01
+Mound,1,0.01
+Leavenworth,1,0.01
+Bridge City,1,0.01
+Westlake,1,0.01
+Abingdon,1,0.01
+Opa Locka,1,0.01
+Carson,1,0.01
+Paoli,1,0.01
+Enumclaw,1,0.01
+Santa Ana,1,0.01
+Crozet,1,0.01
+Mcallen,1,0.01
+West Deptford,1,0.01
+Pitman,1,0.01
+Moraine,1,0.01
+Stillwater,1,0.01
+Jeffersonville,1,0.01
+Beulah,1,0.01
+Barrington,1,0.01
+Bayonne,1,0.01
+Coralville,1,0.01
+Clackamas,1,0.01
+Keizer,1,0.01
+Keyser,1,0.01
+Kaysville,1,0.01
+Radnor,1,0.01
+North Tonawanda,1,0.01
+Des Plaines,1,0.01
+Walled Lake,1,0.01
+Terre Haute,1,0.01
+Lauderhill,1,0.01
+Ortonville,1,0.01
+Provo,1,0.01
+Tukwila,1,0.01
+Coeur D Alene,1,0.01
+Dewitt,1,0.01
+Wexford,1,0.01
+Crossville,1,0.01
+Garfield,1,0.01
+Newburyport,1,0.01
+Roseville,1,0.01
+Kingston,1,0.01
+Fairless Hills,1,0.01
+Oroville,1,0.01
+Calumet City,1,0.01
+Salisbury,1,0.01
+North Versailles,1,0.01
+South Yarmouth,1,0.01
+Geneva,1,0.01
+Granbury,1,0.01
+Hoover,1,0.01
+La Quinta,1,0.01
+Mcdonough,1,0.01
+Maumelle,1,0.01
+Hazelwood,1,0.01
+Weatogue,1,0.01
+Starkville,1,0.01
+Anthem,1,0.01
+Maplewood,1,0.01
+Castro Valley,1,0.01
+Chanhassen,1,0.01
+South Milwaukee,1,0.01
+Franklin Lakes,1,0.01
+Avon,1,0.01
+Waconia,1,0.01
+Reynoldsburg,1,0.01
+Alameda,1,0.01
+National City,1,0.01
+Villa Rica,1,0.01
+Manahawkin,1,0.01
+Willingboro,1,0.01
+Millersville,1,0.01
+Council Bluffs,1,0.01
+Oviedo,1,0.01
+Utica,1,0.01
+Ridley Park,1,0.01
+Kirkwood,1,0.01
+Mauldin,1,0.01
+Rutland,1,0.01
+Arvilla,1,0.01
+Signal Hill,1,0.01
+Rocky Hill,1,0.01
+Redding,1,0.01
+Amelia,1,0.01
+Washington Terrace,1,0.01
+Clemmons,1,0.01
+Brown Deer,1,0.01
+Penns Grove,1,0.01
+Buies Creek,1,0.01
+Hutchinson,1,0.01
+Elk River,1,0.01
+Burley,1,0.01
+York,1,0.01
+Swanzey,1,0.01
+Grove,1,0.01
+Westlake Village,1,0.01
+Sierra Vista,1,0.01
+Elwood,1,0.01
+Marquette,1,0.01
+Capitol Heights,1,0.01
+South Pasadena,1,0.01
+Rochester Hills,1,0.01
+Atlantic Highlands,1,0.01
+Pine Valley,1,0.01
+Mc Farland,1,0.01
+Broomall,1,0.01
+Essex Junction,1,0.01
+Selah,1,0.01
+Traverse City,1,0.01
+Lytle,1,0.01
+Waterbury,1,0.01
+Plattsmouth,1,0.01
+Moline,1,0.01
+Chatsworth,1,0.01
+San Ysidro,1,0.01
+La Crosse,1,0.01
+Massillon,1,0.01
+Kaneohe,1,0.01
+Maple Grove,1,0.01
+Angleton,1,0.01
+Audubon,1,0.01
+Easton,1,0.01
+Tarrytown,1,0.01
+Ellington,1,0.01
+La Vergne,1,0.01
+Wildomar,1,0.01
+Jessup,1,0.01
+Los Gatos,1,0.01
+Holt,1,0.01
+Barberton,1,0.01
+Sugar Notch,1,0.01
+Hudson,1,0.01
+Gardner,1,0.01
+Quincy,1,0.01
+Loves Park,1,0.01
+Watford City,1,0.01
+Mosinee,1,0.01
+Kaukauna,1,0.01
+De Pere,1,0.01
+New Holstein,1,0.01
+Kill Devil Hills,1,0.01
+Bountiful,1,0.01
+Lemon Grove,1,0.01
+Mill Creek,1,0.01
+Liverpool,1,0.01
+Agoura Hills,1,0.01
+Leland,1,0.01
+Wahpeton,1,0.01
+Horicon,1,0.01
+Oakland Park,1,0.01
+Winchester,1,0.01
+Kutztown,1,0.01
+Cape Coral,1,0.01
+Easley,1,0.01
+Canal Fulton,1,0.01
+Chester,1,0.01
+Bellwood,1,0.01
+La Mirada,1,0.01
+Kannapolis,1,0.01
+Costa Mesa,1,0.01
+Apple Valley,1,0.01
+Spencer,1,0.01
+Weston,1,0.01
+Platteville,1,0.01
+Streetsboro,1,0.01
+Thomasville,1,0.01
+Piketon,1,0.01
+Northville,1,0.01
+Lady Lake,1,0.01
+Boulder City,1,0.01
+Caldwell,1,0.01
+Harker Heights,1,0.01
+Mahomet,1,0.01
+Gambrills,1,0.01
+Gansevoort,1,0.01
+Davidson,1,0.01
+Horseshoe Bay,1,0.01
+Yuba City,1,0.01
+Palm Springs,1,0.01
+South Easton,1,0.01
+Grand Blanc,1,0.01
+Tulare,1,0.01
+Cheyenne,1,0.01
+West Caldwell,1,0.01
+North Liberty,1,0.01
+Portage,1,0.01
+Gravette,1,0.01
+Purvis,1,0.01
+Manitou Springs,1,0.01
+Graham,1,0.01
+Poplar Bluff,1,0.01
+Bixby,1,0.01
+Jenks,1,0.01
+White Bear Lake,1,0.01
+Papillion,1,0.01
+El Mirage,1,0.01
+Sunset Valley,1,0.01
+Pulaski,1,0.01
+Sherwood,1,0.01
+Lehi,1,0.01
+Niceville,1,0.01
+Tewksbury,1,0.01
+Joliet,1,0.01
+Malibu,1,0.01
+Milpitas,1,0.01
+Glenmont,1,0.01
+Menasha,1,0.01
+Sheffield Lake,1,0.01
+Abington,1,0.01
+Williston,1,0.01
+Bullock,1,0.01
+Macedonia,1,0.01
+Sterrett,1,0.01
+Wooster,1,0.01
+Jamaica Plain,1,0.01
+Los Alamitos,1,0.01
+Sierra Madre,1,0.01
+Carteret,1,0.01
+Sewickley,1,0.01
+Myrtle Beach,1,0.01
+Hortonville,1,0.01
+Helotes,1,0.01
+Waltham,1,0.01
+Scotch Plains,1,0.01
+Coral Springs,1,0.01
+Batavia,1,0.01
+Leesburg,1,0.01
+Sleepy Hollow,1,0.01
+Severn,1,0.01
+Beech Grove,1,0.01
+Boca Raton,1,0.01
+Wyoming,1,0.01
+Battle Mountain,1,0.01
+Alhambra,1,0.01
+Scarborough,1,0.01
+Panama City Beach,1,0.01
+Meriden,1,0.01
+Branson,1,0.01
+Rock Island,1,0.01
+Normal,1,0.01
+Powder Springs,1,0.01
+Barstow,1,0.01
+Valrico,1,0.01
+Ankeny,1,0.01
+Rosenberg,1,0.01
+Farmington Hills,1,0.01
+Oscoda,1,0.01
+Amsterdam,1,0.01
+Orange Park,1,0.01
+Enterprise,1,0.01
+Hermitage,1,0.01
+Allendale,1,0.01
+Devils Lake,1,0.01
+Mc Kees Rocks,1,0.01
+Springtown,1,0.01
+Needham,1,0.01
+Midwest City,1,0.01
+North Haven,1,0.01
+Amherst,1,0.01
+Bridgeton,1,0.01
+Pingree Grove,1,0.01
+Williamsport,1,0.01
+Platte City,1,0.01
+Palm Desert,1,0.01
+Channelview,1,0.01
+Willis,1,0.01
+Berlin,1,0.01
+Acworth,1,0.01
+Rye,1,0.01
+Jupiter,1,0.01
+Cedar City,1,0.01
+Palo Cedro,1,0.01
+American Fork,1,0.01
+Grandy,1,0.01
+Morrow,1,0.01
+Redwood City,1,0.01
+Saint Johns,1,0.01
+American Canyon,1,0.01
+Belgrade,1,0.01
+Locust,1,0.01
+Discovery Bay,1,0.01
+Destin,1,0.01
+New Castle,1,0.01
+Lewes,1,0.01
+Rock Hill,1,0.01
+Binghamton,1,0.01
+Belle Mead,1,0.01
+Tarpon Springs,1,0.01
+Stayton,1,0.01
+Mechanicsville,1,0.01
+Garner,1,0.01
+Ridgecrest,1,0.01
+Rowlett,1,0.01
+Freeland,1,0.01
+Talbott,1,0.01
+Haymarket,1,0.01
+Indian Trail,1,0.01
+Cibolo,1,0.01
+Milan,1,0.01
+Desoto,1,0.01
+Chapin,1,0.01
+Cullowhee,1,0.01
+Surf City,1,0.01
+Key Biscayne,1,0.01
+Cupertino,1,0.01
+Greer,1,0.01
+Saint Amant,1,0.01
+Goodyear,1,0.01
+Tolleson,1,0.01
+Ponte Vedra,1,0.01
+Fernley,1,0.01
+Cocoa Beach,1,0.01
+Waxhaw,1,0.01
+Brookline,1,0.01
+Skillman,1,0.01
+Merced,1,0.01
+Post Falls,1,0.01
+Reeds Spring,1,0.01
+Hinesville,1,0.01
+Buckeye,1,0.01
+Round Hill,1,0.01
+Canonsburg,1,0.01
+Conyers,1,0.01
+Ramona,1,0.01
+Ingalls,1,0.01
+Del Mar,1,0.01
+Aledo,1,0.01
+Mckinney,1,0.01
+Holly Hill,1,0.01
+Box Elder,1,0.01
+Celebration,1,0.01
+Parkersburg,1,0.01
+La Canada Flintridge,1,0.01
+Bradley,1,0.01
+Aiea,1,0.01
+Murrieta,1,0.01
+Red Bluff,1,0.01
+Sebastian,1,0.01
+Sugar Hill,1,0.01
+Gilroy,1,0.01
+Cartersville,1,0.01
+Cutler Bay,1,0.01
+Hoschton,1,0.01
+Lake Forest,1,0.01
+Ooltewah,1,0.01
+Soldotna,1,0.01
+Klamath Falls,1,0.01
+Laveen,1,0.01
+Loomis,1,0.01
+Morgan Hill,1,0.01
+Chesterfield,1,0.01
+Monticello,1,0.01
+Cottonwood Heights,1,0.01
+Danville,1,0.01
+Centerville,1,0.01
+Cameron Park,1,0.01
+Dundee,1,0.01
+Crowley,1,0.01
+Maryville,1,0.01
+North Bethesda,1,0.01
+Temecula,1,0.01
+Marblehead,1,0.01
+Woodway,1,0.01
+Rosemount,1,0.01
+Menlo Park,1,0.01
+Mission Viejo,1,0.01
+Paris,1,0.01
+Dana Point,1,0.01
+Maricopa,1,0.01
+Cornelius,1,0.01
+Saint Leonard,1,0.01
+Chaska,1,0.01
+Bella Vista,1,0.01

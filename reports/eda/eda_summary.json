@@ -1,0 +1,44 @@
+{
+    "rows": 10000,
+    "columns": 22,
+    "unique_ids": 10000,
+    "unique_cities": 1574,
+    "unique_states": 51,
+    "unique_amenities": 27,
+    "missing_cells": 11254,
+    "missing_cells_percent": 5.115454545454545,
+    "duplicates": {
+        "duplicate_rows": 0,
+        "duplicate_ids": 0,
+        "duplicate_bodies": 39,
+        "duplicate_title_body_pairs": 1
+    },
+    "text_statistics": [
+        {
+            "column": "title",
+            "empty_count": 0,
+            "min_chars": 5,
+            "max_chars": 80,
+            "mean_chars": 32.402,
+            "median_chars": 29.0,
+            "min_words": 1,
+            "max_words": 16,
+            "mean_words": 6.3315,
+            "median_words": 6.0,
+            "p95_words": 10.0
+        },
+        {
+            "column": "body",
+            "empty_count": 0,
+            "min_chars": 6,
+            "max_chars": 1024,
+            "mean_chars": 410.0446,
+            "median_chars": 287.0,
+            "min_words": 1,
+            "max_words": 198,
+            "mean_words": 64.8468,
+            "median_words": 41.0,
+            "p95_words": 162.0
+        }
+    ]
+}

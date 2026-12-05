@@ -1,0 +1,4 @@
+price_type,count,percent
+Monthly,9998,99.98
+Weekly,1,0.01
+Monthly|Weekly,1,0.01
