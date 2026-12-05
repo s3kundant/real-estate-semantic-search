@@ -1,0 +1,11 @@
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+requests
+py7zr
+python-dotenv
+jupyter
+pytest
