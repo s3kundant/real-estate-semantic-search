@@ -1,0 +1,130 @@
+{
+    "source_rows": 9998,
+    "documents_count": 9998,
+    "unique_ids": 9998,
+    "unique_texts": 9998,
+    "duplicate_texts": 0,
+    "empty_documents": 0,
+    "text_statistics": [
+        {
+            "metric": "characters",
+            "min": 170,
+            "max": 1416,
+            "mean": 620.4751950390078,
+            "median": 501.0,
+            "std": 349.63377939034314,
+            "p95": 1244.0
+        },
+        {
+            "metric": "words",
+            "min": 24,
+            "max": 234,
+            "mean": 97.22154430886177,
+            "median": 74.0,
+            "std": 54.347903058434156,
+            "p95": 197.0
+        }
+    ],
+    "metadata_coverage": {
+        "title": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "body": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "category": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "price": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "currency": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "price_type": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "square_feet": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "bedrooms": {
+            "available": 9992,
+            "missing": 6,
+            "coverage_percent": 99.93998799759952
+        },
+        "bathrooms": {
+            "available": 9965,
+            "missing": 33,
+            "coverage_percent": 99.66993398679736
+        },
+        "city": {
+            "available": 9921,
+            "missing": 77,
+            "coverage_percent": 99.22984596919385
+        },
+        "state": {
+            "available": 9921,
+            "missing": 77,
+            "coverage_percent": 99.22984596919385
+        },
+        "amenities": {
+            "available": 6449,
+            "missing": 3549,
+            "coverage_percent": 64.50290058011602
+        },
+        "pets_allowed": {
+            "available": 5835,
+            "missing": 4163,
+            "coverage_percent": 58.361672334466896
+        },
+        "fee": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "has_photo": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "latitude": {
+            "available": 9988,
+            "missing": 10,
+            "coverage_percent": 99.8999799959992
+        },
+        "longitude": {
+            "available": 9988,
+            "missing": 10,
+            "coverage_percent": 99.8999799959992
+        },
+        "source": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        },
+        "timestamp": {
+            "available": 9998,
+            "missing": 0,
+            "coverage_percent": 100.0
+        }
+    },
+    "format": "jsonl",
+    "encoding": "utf-8",
+    "source_sha256": "df20c528b63edf7a6d2a90f9124b0abfe6e819bb8a3edbedea1ffa725feec022",
+    "documents_sha256": "02ab1a9e3a4725ffb60a976a1345972d524fd4b072e37f13368d8df38a6de6e7",
+    "file_size_bytes": 15423102
+}
