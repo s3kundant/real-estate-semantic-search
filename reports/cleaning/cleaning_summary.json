@@ -1,0 +1,40 @@
+{
+    "rows_before": 10000,
+    "rows_after": 9998,
+    "rows_removed": 2,
+    "retention_percent": 99.98,
+    "columns_before": 22,
+    "columns_after": 22,
+    "removed_by_reason": {
+        "missing_id": 0,
+        "empty_text": 0,
+        "unsupported_currency": 0,
+        "unsupported_price_type": 2,
+        "invalid_price": 0,
+        "full_duplicates": 0
+    },
+    "invalid_numeric_values": {
+        "price": 0,
+        "square_feet": 0,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "latitude": 0,
+        "longitude": 0,
+        "time": 0
+    },
+    "missing_cells_before": 11254,
+    "missing_cells_after": 11250,
+    "unique_ids": 9998,
+    "unique_cities": 1573,
+    "unique_states": 51,
+    "remaining_text_duplicates": {
+        "duplicate_bodies": 39,
+        "duplicate_title_body_pairs": 1
+    },
+    "price_statistics": {
+        "min": 200.0,
+        "max": 52500.0,
+        "mean": 1486.391278255651,
+        "median": 1270.0
+    }
+}
