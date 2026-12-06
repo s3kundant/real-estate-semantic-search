@@ -1,0 +1,32 @@
+{
+    "algorithm": "BM25",
+    "documents_count": 9998,
+    "vocabulary_size": 21878,
+    "matrix_shape": [
+        9998,
+        21878
+    ],
+    "nonzero_elements": 751326,
+    "density_percent": 0.3434849141873351,
+    "sparsity_percent": 99.65651508581267,
+    "matrix_dtype": "float32",
+    "matrix_size_bytes": 6050604,
+    "index_size_bytes": 3152160,
+    "build_time_seconds": 0.2878902500087861,
+    "documents_sha256": "02ab1a9e3a4725ffb60a976a1345972d524fd4b072e37f13368d8df38a6de6e7",
+    "parameters": {
+        "k1": 1.2,
+        "b": 0.75,
+        "ngram_range": [
+            1,
+            1
+        ],
+        "lowercase": true,
+        "binary_query": true
+    },
+    "average_document_length": 98.37147429485897,
+    "min_document_length": 24,
+    "max_document_length": 239,
+    "min_idf": 5.000625079176824e-05,
+    "max_idf": 8.804775258867686
+}
