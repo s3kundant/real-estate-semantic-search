@@ -1,0 +1,1598 @@
+[
+    {
+        "case_id": "scenario_003_en",
+        "result": {
+            "query": "Apartment with 2 bedrooms in Chevy Chase, MD",
+            "language": "en",
+            "status": "ok",
+            "answer": "Selected listings:\n\n1. Prominence Apartments Two BR Luxury Apartment Homes\nChevy Chase, MD\nMonthly rent: $2,422.00 per month\nBedrooms: 2\nBathrooms: 2\n[ID: 5508886428]\n\n2. Great Central Location Two BR, Two BA\nChevy Chase, MD\nMonthly rent: $2,575.00 per month\nBedrooms: 2\nBathrooms: 2\n[ID: 5508894636]\n\nHistorical listings. Current availability is not verified.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": null,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [
+                "5508886428",
+                "5508894636",
+                "5668225946",
+                "5508889923",
+                "5508883640",
+                "5664596628",
+                "5509044848",
+                "5668630330",
+                "5659275619",
+                "5508724092"
+            ],
+            "context_ids": [
+                "5508886428",
+                "5508894636",
+                "5668225946",
+                "5508889923",
+                "5508883640"
+            ],
+            "recommendations": [
+                {
+                    "id": "5508886428",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms"
+                    ],
+                    "metadata": {
+                        "title": "Prominence Apartments Two BR Luxury Apartment Homes",
+                        "body": "Square footage: 1300 square feet, unit number: 1126. Price from: $2,422. This amazing two beds apartment offers a spacious floorplan complete with floor to ceiling windows and 2 massive bedrooms! This apartment also has 9 closets and wood flooring throughout! Apartments presents city living in a neighborhood atmosphere. We are just a quick walk from the Friendship Heights Metro, restaurants, nightlife and upscale Gallerie. These newly-up-to-date homes are complete with stainless, ceramic tiles, beautiful wood flooring, oversized closets and enclosed glass sun rooms. Enjoy the wonderful views of the National Cathedral, Bethesda and more. You'll find everything you need with a twenty-four-hour concierge. Enjoy the amazing collection of amenities that include a rooftop with swimming pools and tennis courts. presents unrivaled luxurious living in 1 of the finest DC area neighborhoods. More units available: one Bd / 1 Bedrooms 1,057 sq. feet for $2,103/mo | two Bd / 2 Bedrooms 1,300 sq.",
+                        "category": "housing/rent/apartment",
+                        "price": 2422,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1300,
+                        "bedrooms": 2,
+                        "bathrooms": 2,
+                        "city": "Chevy Chase",
+                        "state": "MD",
+                        "amenities": [
+                            "tennis",
+                            "wood floors"
+                        ],
+                        "pets_allowed": [],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 38.9799,
+                        "longitude": -77.0798,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568759628
+                    },
+                    "retrieval_rank": 1,
+                    "retrieval_score": 10.772795677185059
+                },
+                {
+                    "id": "5508894636",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms"
+                    ],
+                    "metadata": {
+                        "title": "Great Central Location Two BR, Two BA",
+                        "body": "Square footage: 1300 sq-ft, unit number: 1708. Price from: $2,575. This amazing two beds apartment offers a spacious floorplan complete with floor to ceiling windows and 2 huge bedrooms! This apartment also has 9 closets and wood flooring throughout! Apartments presents city living in a neighborhood atmosphere. We are just a quick walk from the Friendship Heights Metro, restaurants, nightlife and upscale Gallerie. These newly-up-to-date homes are complete with stainless, ceramic tiles, beautiful wood flooring, oversized closets and enclosed glass sun rooms. Enjoy the wonderful views of the National Cathedral, Bethesda and more. You'll find everything you need with a 24hr concierge. Enjoy the amazing collection of amenities that include a rooftop with swimming pools and tennis courts. presents unrivaled luxurious living in 1 of the finest DC area neighborhoods. More units available: one Bd / 1 Bedrooms 1,057 sq-ft for $2,103/mo | two Bd / 2 Bedrooms 1,300 sq-ft for $2,504/mo | two Bd / 2 Bedrooms 1,300 sq.",
+                        "category": "housing/rent/apartment",
+                        "price": 2575,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1300,
+                        "bedrooms": 2,
+                        "bathrooms": 2,
+                        "city": "Chevy Chase",
+                        "state": "MD",
+                        "amenities": [
+                            "tennis",
+                            "wood floors"
+                        ],
+                        "pets_allowed": [],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 38.9799,
+                        "longitude": -77.0798,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568760063
+                    },
+                    "retrieval_rank": 2,
+                    "retrieval_score": 10.255745887756348
+                }
+            ],
+            "raw_generation": {
+                "recommendations": [
+                    {
+                        "id": "5508886428",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms"
+                        ]
+                    },
+                    {
+                        "id": "5508894636",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms"
+                        ]
+                    }
+                ]
+            },
+            "validation_errors": [],
+            "generation_valid": true,
+            "llm_called": true,
+            "retrieval_ms": 1359.1028750233818,
+            "generation_ms": 7734.042541997042,
+            "total_ms": 9095.499457995174,
+            "prompt_tokens": 1514,
+            "completion_tokens": 113
+        }
+    },
+    {
+        "case_id": "scenario_003_ru",
+        "result": {
+            "query": "Квартира с 2 спальнями в городе Chevy Chase, штат MD",
+            "language": "ru",
+            "status": "ok",
+            "answer": "Подобранные объявления:\n\n1. Prominence Apartments Two BR Luxury Apartment Homes\nChevy Chase, MD\nСтоимость аренды: $2,422.00 в месяц\nСпален: 2\nВанных комнат: 2\n[ID: 5508886428]\n\n2. Great Central Location Two BR, Two BA\nChevy Chase, MD\nСтоимость аренды: $2,575.00 в месяц\nСпален: 2\nВанных комнат: 2\n[ID: 5508894636]\n\nДанные исторические. Актуальная доступность не проверялась.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": null,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [
+                "5508886428",
+                "5508894636",
+                "5668225946",
+                "5508889923",
+                "5508883640",
+                "5664596628",
+                "5509044848",
+                "5508721845",
+                "5508722113",
+                "5668622517"
+            ],
+            "context_ids": [
+                "5508886428",
+                "5508894636",
+                "5668225946",
+                "5508889923",
+                "5508883640"
+            ],
+            "recommendations": [
+                {
+                    "id": "5508886428",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms"
+                    ],
+                    "metadata": {
+                        "title": "Prominence Apartments Two BR Luxury Apartment Homes",
+                        "body": "Square footage: 1300 square feet, unit number: 1126. Price from: $2,422. This amazing two beds apartment offers a spacious floorplan complete with floor to ceiling windows and 2 massive bedrooms! This apartment also has 9 closets and wood flooring throughout! Apartments presents city living in a neighborhood atmosphere. We are just a quick walk from the Friendship Heights Metro, restaurants, nightlife and upscale Gallerie. These newly-up-to-date homes are complete with stainless, ceramic tiles, beautiful wood flooring, oversized closets and enclosed glass sun rooms. Enjoy the wonderful views of the National Cathedral, Bethesda and more. You'll find everything you need with a twenty-four-hour concierge. Enjoy the amazing collection of amenities that include a rooftop with swimming pools and tennis courts. presents unrivaled luxurious living in 1 of the finest DC area neighborhoods. More units available: one Bd / 1 Bedrooms 1,057 sq. feet for $2,103/mo | two Bd / 2 Bedrooms 1,300 sq.",
+                        "category": "housing/rent/apartment",
+                        "price": 2422,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1300,
+                        "bedrooms": 2,
+                        "bathrooms": 2,
+                        "city": "Chevy Chase",
+                        "state": "MD",
+                        "amenities": [
+                            "tennis",
+                            "wood floors"
+                        ],
+                        "pets_allowed": [],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 38.9799,
+                        "longitude": -77.0798,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568759628
+                    },
+                    "retrieval_rank": 1,
+                    "retrieval_score": 10.22005558013916
+                },
+                {
+                    "id": "5508894636",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms"
+                    ],
+                    "metadata": {
+                        "title": "Great Central Location Two BR, Two BA",
+                        "body": "Square footage: 1300 sq-ft, unit number: 1708. Price from: $2,575. This amazing two beds apartment offers a spacious floorplan complete with floor to ceiling windows and 2 huge bedrooms! This apartment also has 9 closets and wood flooring throughout! Apartments presents city living in a neighborhood atmosphere. We are just a quick walk from the Friendship Heights Metro, restaurants, nightlife and upscale Gallerie. These newly-up-to-date homes are complete with stainless, ceramic tiles, beautiful wood flooring, oversized closets and enclosed glass sun rooms. Enjoy the wonderful views of the National Cathedral, Bethesda and more. You'll find everything you need with a 24hr concierge. Enjoy the amazing collection of amenities that include a rooftop with swimming pools and tennis courts. presents unrivaled luxurious living in 1 of the finest DC area neighborhoods. More units available: one Bd / 1 Bedrooms 1,057 sq-ft for $2,103/mo | two Bd / 2 Bedrooms 1,300 sq-ft for $2,504/mo | two Bd / 2 Bedrooms 1,300 sq.",
+                        "category": "housing/rent/apartment",
+                        "price": 2575,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1300,
+                        "bedrooms": 2,
+                        "bathrooms": 2,
+                        "city": "Chevy Chase",
+                        "state": "MD",
+                        "amenities": [
+                            "tennis",
+                            "wood floors"
+                        ],
+                        "pets_allowed": [],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 38.9799,
+                        "longitude": -77.0798,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568760063
+                    },
+                    "retrieval_rank": 2,
+                    "retrieval_score": 9.649527549743652
+                }
+            ],
+            "raw_generation": {
+                "recommendations": [
+                    {
+                        "id": "5508886428",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms"
+                        ]
+                    },
+                    {
+                        "id": "5508894636",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms"
+                        ]
+                    }
+                ]
+            },
+            "validation_errors": [],
+            "generation_valid": true,
+            "llm_called": true,
+            "retrieval_ms": 1649.5269580045715,
+            "generation_ms": 6617.062459001318,
+            "total_ms": 8267.51616699039,
+            "prompt_tokens": 1523,
+            "completion_tokens": 113
+        }
+    },
+    {
+        "case_id": "scenario_009_en",
+        "result": {
+            "query": "Apartment in NY with storage",
+            "language": "en",
+            "status": "ok",
+            "answer": "Selected listings:\n\n1. One BR Apartment with balcony and views of NYC skyline.\nJersey City, NJ\nMonthly rent: $3,005.00 per month\nBedrooms: 1\nAmenities: fireplace, patio/deck, playground, pool, storage, washer dryer, wood floors\n[ID: 5509215521]\n\n2. Be the first to live in this beautiful and totally renovated first floor 2\nHoboken, NJ\nMonthly rent: $2,500.00 per month\nBedrooms: 2\nAmenities: storage, wood floors\n[ID: 5509004439]\n\n3. One BR 20 East Morris Ave\nBuffalo, NY\nMonthly rent: $840.00 per month\nBedrooms: 1\nAmenities: cable or satellite, dishwasher, refrigerator, storage\n[ID: 5668621929]\n\nHistorical listings. Current availability is not verified.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": null,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [
+                "5509215521",
+                "5509149487",
+                "5509004439",
+                "5668621929",
+                "5668621961",
+                "5509106349",
+                "5667891676",
+                "5509041621",
+                "5515831314",
+                "5660299696"
+            ],
+            "context_ids": [
+                "5509215521",
+                "5509149487",
+                "5509004439",
+                "5668621929",
+                "5668621961"
+            ],
+            "recommendations": [
+                {
+                    "id": "5509215521",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "One BR Apartment with balcony and views of NYC skyline.",
+                        "body": "RESIDENTIAL FEATURES: WOODEN FLOORS GOURMET KITCHENS FULL-SIZE CLOTHS WASHER AND DRIER PLUSH CARPETING IN BEDROOMS CERAMIC TILE BATHROOMS WALK-IN CLOSETS BALCONIES TAN SKYLINE VIEWS. SELECT APARTMENT HOMES BUILDING AMENITIES: FULL SERVICE CONCIERGE YOGA STUDIO WITH FITNESS ON DEMAND STATE-OF-THE-ART FITNESS CENTERS RESORT-STYLE POOL SPA LOUNGE AREAS BBQ GRILLS DOUBLE-SIDED FIREPLACE OUTDOOR BILLIARDS CHIC CLUBROOMS SKY BAR AND LOUNGE CLUBROOM WITH SKY TERRACE CHILDREN S INDOOR PLAYROOM OUTDOOR PLAY AREA OUTDOOR CATERING AND MEETING SPACE CONFERENCE ROOMS ON-SITE RETAIL WIFI IN AREAS DOG RUN PETS ALLOWED BIKE STORAGE LEASING TERMS: Month Rent based on lease length:.",
+                        "category": "housing/rent/apartment",
+                        "price": 3005,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 710,
+                        "bedrooms": 1,
+                        "bathrooms": 1,
+                        "city": "Jersey City",
+                        "state": "NJ",
+                        "amenities": [
+                            "fireplace",
+                            "patio/deck",
+                            "playground",
+                            "pool",
+                            "storage",
+                            "washer dryer",
+                            "wood floors"
+                        ],
+                        "pets_allowed": [],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 40.722,
+                        "longitude": -74.0644,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568779552
+                    },
+                    "retrieval_rank": 1,
+                    "retrieval_score": 4.225770950317383
+                },
+                {
+                    "id": "5509004439",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Be the first to live in this beautiful and totally renovated first floor 2",
+                        "body": "Be the 1st to live in this beautiful and totally updated 1st floor 2 beds apartment in a peaceful location uptown! Fresh paint and new hardwood flooring throughout. Kitchen features all brand new SSA, new white cabinets and marble counter tops. State of the art Bath Design in Kaleidoscope accent border, vanity and shower bath-tub with sliding glass doors. All rooms have remote controlled light/overhead fans. Private storage and laundry in the basement. Large shared yard. Shopping, restaurants, Lightrail/bus nearby.",
+                        "category": "housing/rent/apartment",
+                        "price": 2500,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 650,
+                        "bedrooms": 2,
+                        "bathrooms": 1,
+                        "city": "Hoboken",
+                        "state": "NJ",
+                        "amenities": [
+                            "storage",
+                            "wood floors"
+                        ],
+                        "pets_allowed": [],
+                        "fee": "no",
+                        "has_photo": "yes",
+                        "latitude": 40.7462,
+                        "longitude": -74.0349,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568766789
+                    },
+                    "retrieval_rank": 3,
+                    "retrieval_score": 2.835278272628784
+                },
+                {
+                    "id": "5668621929",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "One BR 20 East Morris Ave",
+                        "body": "This unit is located at twenty East Morris Ave, Buffalo, 14214, NYMonthly rental rates range from $840 - $875We have one - two beds units available for rent Apartment features include:-- Refrigerator- Storage- Heat Included- Water Included- On-Site Laundry- Public Transportation- Dishwasher- Trash Removal Included",
+                        "category": "housing/rent/apartment",
+                        "price": 840,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 775,
+                        "bedrooms": 1,
+                        "bathrooms": 1,
+                        "city": "Buffalo",
+                        "state": "NY",
+                        "amenities": [
+                            "cable or satellite",
+                            "dishwasher",
+                            "refrigerator",
+                            "storage"
+                        ],
+                        "pets_allowed": [],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 42.9112,
+                        "longitude": -78.8171,
+                        "source": "RentLingo",
+                        "timestamp": 1577359091
+                    },
+                    "retrieval_rank": 4,
+                    "retrieval_score": 2.7549147605895996
+                }
+            ],
+            "raw_generation": {
+                "recommendations": [
+                    {
+                        "id": "5509215521",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5509004439",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5668621929",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "amenities"
+                        ]
+                    }
+                ]
+            },
+            "validation_errors": [],
+            "generation_valid": true,
+            "llm_called": true,
+            "retrieval_ms": 2500.790624995716,
+            "generation_ms": 7712.800624984084,
+            "total_ms": 10214.445625024382,
+            "prompt_tokens": 1523,
+            "completion_tokens": 161
+        }
+    },
+    {
+        "case_id": "scenario_009_ru",
+        "result": {
+            "query": "Квартира в штате NY: место для хранения",
+            "language": "ru",
+            "status": "ok",
+            "answer": "Подобранные объявления:\n\n1. Two BR One BA Apartment W/ Garage\nGouverneur, NY\nСтоимость аренды: $725.00 в месяц\nСпален: 2\nВанных комнат: 1\n[ID: 5660299661]\n\n2. Four BR Two BA Apartment W/ Garage\nGouverneur, NY\nСтоимость аренды: $1,000.00 в месяц\nСпален: 4\nВанных комнат: 2\n[ID: 5660299696]\n\n3. One BR Apartment with balcony and views of NYC skyline.\nJersey City, NJ\nСтоимость аренды: $3,005.00 в месяц\nСпален: 1\nВанных комнат: 1\n[ID: 5509215521]\n\nДанные исторические. Актуальная доступность не проверялась.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": null,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [
+                "5660299661",
+                "5508911253",
+                "5509215521",
+                "5660299696",
+                "5509221781",
+                "5509259293",
+                "5515831314",
+                "5668662370",
+                "5509147727",
+                "5509152430"
+            ],
+            "context_ids": [
+                "5660299661",
+                "5508911253",
+                "5509215521",
+                "5660299696",
+                "5509221781"
+            ],
+            "recommendations": [
+                {
+                    "id": "5660299661",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms"
+                    ],
+                    "metadata": {
+                        "title": "Two BR One BA Apartment W/ Garage",
+                        "body": "Gouverneur WE ARE BOTH PET FRIENDLY AND FAMILY FRIENDLY 2 BEDs one BATHROOMs LARGE SUNNY WINDOWS LARGE WASHER/DRYER AREA ABUNDANT CLOSET SPACE one STALL DETACHED GARAGE INCLUDED IN RENT IS *TRASH *LAWN CARE *24hr MAINTENANCE TENANT PAYS FOR *ELECTRIC *HEAT (NATURAL GAS) *WATER/SEWER WE HAVE A TENNIS COURT AS WELL AS A BASKETBALL COURT ON SITE eight PLAY-AREA AREAS FOR THE CHILDREN LARGE COMMUNITY CENTER TO APPLY GO TO GOUVERNEUR.LIVEATPARKSTEAD.COM TODAY! Balcony, Deck, Patio or Porch, Cable Ready, Dishwasher, Oversized Closets, Washer / dryer Connections, Highspeed broadband Available, Garage and/or Sheltered parking, Additional storage, Club house, Basketball Court(s), Tennis Court(s), Small breed dogs accepted, Large Dogs , Cats allowed",
+                        "category": "housing/rent/apartment",
+                        "price": 725,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1106,
+                        "bedrooms": 2,
+                        "bathrooms": 1,
+                        "city": "Gouverneur",
+                        "state": "NY",
+                        "amenities": [
+                            "basketball",
+                            "cable or satellite",
+                            "clubhouse",
+                            "dishwasher",
+                            "internet access",
+                            "parking",
+                            "patio/deck",
+                            "playground",
+                            "storage",
+                            "tennis",
+                            "washer dryer"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 44.3024,
+                        "longitude": -75.4157,
+                        "source": "RentDigs.com",
+                        "timestamp": 1576685859
+                    },
+                    "retrieval_rank": 1,
+                    "retrieval_score": 0.510348379611969
+                },
+                {
+                    "id": "5660299696",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms"
+                    ],
+                    "metadata": {
+                        "title": "Four BR Two BA Apartment W/ Garage",
+                        "body": "Gouverneur WE ARE PET FRIENDLY 4 BEDs two BATHROOMs LARGE SUNNY WINDOWS LARGE LAUNDRY AREA ABUNDANT CLOSET SPACE one STALL DETACHED GARAGE INCLUDED IN RENT IS *TRASH *LAWN CARE *SNOW REMOVAL*24hr MAINTENANCE TENANT PAYS FOR *ELECTRIC *HEAT (NATURAL GAS) *WATER/SEWER WE HAVE A TENNIS COURT AS WELL AS A BASKETBALL COURT ON SITE eight PLAY-AREA AREAS LARGE COMMUNITY CENTER TO APPLY GO TO GOUVERNEUR.LIVEATPARKSTEAD.COM TODAY! Balcony, Deck, Patio or Porch, Cable Ready, Dishwasher, Oversized Closets, Washer / dryer Connections, Broadband internet Available, Garage and/or Sheltered parking, Additional storage, Club house, Basketball Court(s), Tennis Court(s), Smaller dogs allowed, Large Dogs , Cats allowed",
+                        "category": "housing/rent/apartment",
+                        "price": 1000,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1654,
+                        "bedrooms": 4,
+                        "bathrooms": 2,
+                        "city": "Gouverneur",
+                        "state": "NY",
+                        "amenities": [
+                            "basketball",
+                            "cable or satellite",
+                            "clubhouse",
+                            "dishwasher",
+                            "internet access",
+                            "parking",
+                            "patio/deck",
+                            "playground",
+                            "storage",
+                            "tennis",
+                            "washer dryer"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 44.3024,
+                        "longitude": -75.4157,
+                        "source": "RentDigs.com",
+                        "timestamp": 1576685860
+                    },
+                    "retrieval_rank": 4,
+                    "retrieval_score": -0.07806000858545303
+                },
+                {
+                    "id": "5509215521",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms"
+                    ],
+                    "metadata": {
+                        "title": "One BR Apartment with balcony and views of NYC skyline.",
+                        "body": "RESIDENTIAL FEATURES: WOODEN FLOORS GOURMET KITCHENS FULL-SIZE CLOTHS WASHER AND DRIER PLUSH CARPETING IN BEDROOMS CERAMIC TILE BATHROOMS WALK-IN CLOSETS BALCONIES TAN SKYLINE VIEWS. SELECT APARTMENT HOMES BUILDING AMENITIES: FULL SERVICE CONCIERGE YOGA STUDIO WITH FITNESS ON DEMAND STATE-OF-THE-ART FITNESS CENTERS RESORT-STYLE POOL SPA LOUNGE AREAS BBQ GRILLS DOUBLE-SIDED FIREPLACE OUTDOOR BILLIARDS CHIC CLUBROOMS SKY BAR AND LOUNGE CLUBROOM WITH SKY TERRACE CHILDREN S INDOOR PLAYROOM OUTDOOR PLAY AREA OUTDOOR CATERING AND MEETING SPACE CONFERENCE ROOMS ON-SITE RETAIL WIFI IN AREAS DOG RUN PETS ALLOWED BIKE STORAGE LEASING TERMS: Month Rent based on lease length:.",
+                        "category": "housing/rent/apartment",
+                        "price": 3005,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 710,
+                        "bedrooms": 1,
+                        "bathrooms": 1,
+                        "city": "Jersey City",
+                        "state": "NJ",
+                        "amenities": [
+                            "fireplace",
+                            "patio/deck",
+                            "playground",
+                            "pool",
+                            "storage",
+                            "washer dryer",
+                            "wood floors"
+                        ],
+                        "pets_allowed": [],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 40.722,
+                        "longitude": -74.0644,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568779552
+                    },
+                    "retrieval_rank": 3,
+                    "retrieval_score": 0.08731190860271454
+                }
+            ],
+            "raw_generation": {
+                "recommendations": [
+                    {
+                        "id": "5660299661",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms"
+                        ]
+                    },
+                    {
+                        "id": "5660299696",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms"
+                        ]
+                    },
+                    {
+                        "id": "5509215521",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms"
+                        ]
+                    }
+                ]
+            },
+            "validation_errors": [],
+            "generation_valid": true,
+            "llm_called": true,
+            "retrieval_ms": 1008.730083995033,
+            "generation_ms": 8490.188000025228,
+            "total_ms": 9500.034708995372,
+            "prompt_tokens": 1762,
+            "completion_tokens": 164
+        }
+    },
+    {
+        "case_id": "scenario_015_en",
+        "result": {
+            "query": "Apartment with tennis, dogs allowed",
+            "language": "en",
+            "status": "ok",
+            "answer": "Selected listings:\n\n1. Two BR Apartment - Large & Bright\nEllington, CT\nMonthly rent: $1,163.00 per month\nBedrooms: 2\nBathrooms: 1.5\nAmenities: ac, basketball, tennis, washer dryer\n[ID: 5509158337]\n\n2. Smyrna, One BA, Apartment - in a great area. Dog OK!\nSmyrna, GA\nMonthly rent: $1,200.00 per month\nBedrooms: 1\nBathrooms: 1\nAmenities: clubhouse, gym, pool, tennis, tv\n[ID: 5509270611]\n\n3. Gorgeous Raleigh, Two BR, Two BA. Pet OK!\nRaleigh, NC\nMonthly rent: $979.00 per month\nBedrooms: 2\nBathrooms: 2\nAmenities: ac, clubhouse, dishwasher, fireplace, gym, patio/deck, playground, pool, refrigerator, tennis, washer dryer\n[ID: 5509028204]\n\nHistorical listings. Current availability is not verified.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": null,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [
+                "5509158337",
+                "5509224894",
+                "5509001556",
+                "5509270611",
+                "5509028204",
+                "5660299696",
+                "5509271347",
+                "5509000066",
+                "5660299661",
+                "5660299676"
+            ],
+            "context_ids": [
+                "5509158337",
+                "5509224894",
+                "5509001556",
+                "5509270611",
+                "5509028204"
+            ],
+            "recommendations": [
+                {
+                    "id": "5509158337",
+                    "highlights": [
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Two BR Apartment - Large & Bright",
+                        "body": "Cornfield Apartments situated on 32 acres of beautifully appointed grounds. We accept two pets per apartment home with max weight of 50 pounds. full grown for dogs. There is a one-time pet of $400. Monthly pet rent is $20 per pet. Management approval is required. for our complete pet conditions. Pets. Fully applianced kitchens, Private basements, Washer / dryer hookups, On-site professional Management/maintenance staff, Wall-to-wall carpeting, twenty-four hour emergency maintenance, Plenty of closet space, Tennis and basketball court, Outdoor patios, Private entrances, A-c, Private parking spot, Small pets welcome with Management approval, Close to Hartford and Springfield. Basketball Court(s), Emergency Maintenance, Tennis Court(s), Pet Friendly.",
+                        "category": "housing/rent/apartment",
+                        "price": 1163,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1034,
+                        "bedrooms": 2,
+                        "bathrooms": 1.5,
+                        "city": "Ellington",
+                        "state": "CT",
+                        "amenities": [
+                            "ac",
+                            "basketball",
+                            "tennis",
+                            "washer dryer"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "yes",
+                        "latitude": 41.9144,
+                        "longitude": -72.445,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568776974
+                    },
+                    "retrieval_rank": 1,
+                    "retrieval_score": 2.590277671813965
+                },
+                {
+                    "id": "5509270611",
+                    "highlights": [
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Smyrna, One BA, Apartment - in a great area. Dog OK!",
+                        "body": "Square footage: 756 sq-ft, unit number: 01. Welcome to The Atlantic Vinings Location Is Everything! The Atlantic Vinings is a lush edge of Atlanta. Ornate Zen Gardens, exceptional amenities, and tranquil scenery create a metropolitan oasis with accessibility to shopping and dining. Whether you're winding down beside the pool, enjoying a match on the lighted tennis, or hosting a party in the club house, The Atlantic Vinings has everything you want in a home. TELEVISION Lounge, Car Care Center, WiFi Access Pool-side, Package Receiving, Brand New twenty-four hour Fitness facilities, Laundry Facility, two Tennis courts with lighting, On-Site Maintenance two Resort-Style Swimming Pools, Walking Trail, Bark Park. Other lease term options available with price depending. More units available: three Bd / 2 Bedrooms 1,627 sq.",
+                        "category": "housing/rent/apartment",
+                        "price": 1200,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 756,
+                        "bedrooms": 1,
+                        "bathrooms": 1,
+                        "city": "Smyrna",
+                        "state": "GA",
+                        "amenities": [
+                            "clubhouse",
+                            "gym",
+                            "pool",
+                            "tennis",
+                            "tv"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "no",
+                        "latitude": 33.8737,
+                        "longitude": -84.5097,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568782233
+                    },
+                    "retrieval_rank": 4,
+                    "retrieval_score": 1.1485319137573242
+                },
+                {
+                    "id": "5509028204",
+                    "highlights": [
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Gorgeous Raleigh, Two BR, Two BA. Pet OK!",
+                        "body": "Pine Winds Apartments, Southeast Raleigh's premier apartment community, offers a relaxed, kicked-back lifestyle you will enjoy calling home. Come and chase your cares away on a rocking chair porch or relieve stress by taking a quiet stroll around your own community pond with fountain. Stay active by swinging a racket on the community tennis courts, enjoy picnic and outdoor grilling areas. Spend an refreshing swimming pool with large sundeck. Come see our newly remodeled apartments with upgraded kitchens. You'll see why Pine Winds offers the lifestyle you deserve. Refreshing Shared swimming pool with Huge Sundeck, Newly Renovated Club house with Rocking Chair Veranda, 24/7 Fitness facilities, Relaxing Community Pond with Tranquil Water Feature, On-Site Laundry Facilities, Tennis Courts, Play-area and Activity Center, Pet Friendly, Bark Park, BBQ/Picnic Area, Professional center with Free Wi-Fi, Professional On-Site Maintenance, Professional Management office onsite Team, Ups",
+                        "category": "housing/rent/apartment",
+                        "price": 979,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1028,
+                        "bedrooms": 2,
+                        "bathrooms": 2,
+                        "city": "Raleigh",
+                        "state": "NC",
+                        "amenities": [
+                            "ac",
+                            "clubhouse",
+                            "dishwasher",
+                            "fireplace",
+                            "gym",
+                            "patio/deck",
+                            "playground",
+                            "pool",
+                            "refrigerator",
+                            "tennis",
+                            "washer dryer"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 35.823,
+                        "longitude": -78.6438,
+                        "source": "RentDigs.com",
+                        "timestamp": 1568768671
+                    },
+                    "retrieval_rank": 5,
+                    "retrieval_score": 0.8672823309898376
+                }
+            ],
+            "raw_generation": {
+                "recommendations": [
+                    {
+                        "id": "5509158337",
+                        "highlights": [
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5509270611",
+                        "highlights": [
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5509028204",
+                        "highlights": [
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms",
+                            "amenities"
+                        ]
+                    }
+                ]
+            },
+            "validation_errors": [],
+            "generation_valid": true,
+            "llm_called": true,
+            "retrieval_ms": 1039.798999991035,
+            "generation_ms": 8239.548459008802,
+            "total_ms": 9280.575291981222,
+            "prompt_tokens": 1640,
+            "completion_tokens": 167
+        }
+    },
+    {
+        "case_id": "scenario_015_ru",
+        "result": {
+            "query": "Квартира: теннисный корт, разрешено проживание с собаками",
+            "language": "ru",
+            "status": "ok",
+            "answer": "Подобранные объявления:\n\n1. Four BR Two BA Apartment W/ Garage\nGouverneur, NY\nСтоимость аренды: $1,000.00 в месяц\nСпален: 4\nВанных комнат: 2\nУдобства: basketball, cable or satellite, clubhouse, dishwasher, internet access, parking, patio/deck, playground, storage, tennis, washer dryer\n[ID: 5660299696]\n\n2. Two BR One BA Apartment W/ Garage\nGouverneur, NY\nСтоимость аренды: $725.00 в месяц\nСпален: 2\nВанных комнат: 1\nУдобства: basketball, cable or satellite, clubhouse, dishwasher, internet access, parking, patio/deck, playground, storage, tennis, washer dryer\n[ID: 5660299661]\n\n3. Three BR Two BA Apartment W/ Garage\nGouverneur, NY\nСтоимость аренды: $825.00 в месяц\nСпален: 3\nВанных комнат: 2\nУдобства: basketball, cable or satellite, clubhouse, dishwasher, internet access, parking, patio/deck, playground, storage, tennis, washer dryer\n[ID: 5660299676]\n\nДанные исторические. Актуальная доступность не проверялась.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": null,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [
+                "5509099686",
+                "5660299696",
+                "5660299661",
+                "5509118216",
+                "5660299676",
+                "5509257437",
+                "5509148029",
+                "5509136521",
+                "5509258507",
+                "5508731852"
+            ],
+            "context_ids": [
+                "5509099686",
+                "5660299696",
+                "5660299661",
+                "5509118216",
+                "5660299676"
+            ],
+            "recommendations": [
+                {
+                    "id": "5660299696",
+                    "highlights": [
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Four BR Two BA Apartment W/ Garage",
+                        "body": "Gouverneur WE ARE PET FRIENDLY 4 BEDs two BATHROOMs LARGE SUNNY WINDOWS LARGE LAUNDRY AREA ABUNDANT CLOSET SPACE one STALL DETACHED GARAGE INCLUDED IN RENT IS *TRASH *LAWN CARE *SNOW REMOVAL*24hr MAINTENANCE TENANT PAYS FOR *ELECTRIC *HEAT (NATURAL GAS) *WATER/SEWER WE HAVE A TENNIS COURT AS WELL AS A BASKETBALL COURT ON SITE eight PLAY-AREA AREAS LARGE COMMUNITY CENTER TO APPLY GO TO GOUVERNEUR.LIVEATPARKSTEAD.COM TODAY! Balcony, Deck, Patio or Porch, Cable Ready, Dishwasher, Oversized Closets, Washer / dryer Connections, Broadband internet Available, Garage and/or Sheltered parking, Additional storage, Club house, Basketball Court(s), Tennis Court(s), Smaller dogs allowed, Large Dogs , Cats allowed",
+                        "category": "housing/rent/apartment",
+                        "price": 1000,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1654,
+                        "bedrooms": 4,
+                        "bathrooms": 2,
+                        "city": "Gouverneur",
+                        "state": "NY",
+                        "amenities": [
+                            "basketball",
+                            "cable or satellite",
+                            "clubhouse",
+                            "dishwasher",
+                            "internet access",
+                            "parking",
+                            "patio/deck",
+                            "playground",
+                            "storage",
+                            "tennis",
+                            "washer dryer"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 44.3024,
+                        "longitude": -75.4157,
+                        "source": "RentDigs.com",
+                        "timestamp": 1576685860
+                    },
+                    "retrieval_rank": 2,
+                    "retrieval_score": -0.44592851400375366
+                },
+                {
+                    "id": "5660299661",
+                    "highlights": [
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Two BR One BA Apartment W/ Garage",
+                        "body": "Gouverneur WE ARE BOTH PET FRIENDLY AND FAMILY FRIENDLY 2 BEDs one BATHROOMs LARGE SUNNY WINDOWS LARGE WASHER/DRYER AREA ABUNDANT CLOSET SPACE one STALL DETACHED GARAGE INCLUDED IN RENT IS *TRASH *LAWN CARE *24hr MAINTENANCE TENANT PAYS FOR *ELECTRIC *HEAT (NATURAL GAS) *WATER/SEWER WE HAVE A TENNIS COURT AS WELL AS A BASKETBALL COURT ON SITE eight PLAY-AREA AREAS FOR THE CHILDREN LARGE COMMUNITY CENTER TO APPLY GO TO GOUVERNEUR.LIVEATPARKSTEAD.COM TODAY! Balcony, Deck, Patio or Porch, Cable Ready, Dishwasher, Oversized Closets, Washer / dryer Connections, Highspeed broadband Available, Garage and/or Sheltered parking, Additional storage, Club house, Basketball Court(s), Tennis Court(s), Small breed dogs accepted, Large Dogs , Cats allowed",
+                        "category": "housing/rent/apartment",
+                        "price": 725,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1106,
+                        "bedrooms": 2,
+                        "bathrooms": 1,
+                        "city": "Gouverneur",
+                        "state": "NY",
+                        "amenities": [
+                            "basketball",
+                            "cable or satellite",
+                            "clubhouse",
+                            "dishwasher",
+                            "internet access",
+                            "parking",
+                            "patio/deck",
+                            "playground",
+                            "storage",
+                            "tennis",
+                            "washer dryer"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 44.3024,
+                        "longitude": -75.4157,
+                        "source": "RentDigs.com",
+                        "timestamp": 1576685859
+                    },
+                    "retrieval_rank": 3,
+                    "retrieval_score": -0.4757665991783142
+                },
+                {
+                    "id": "5660299676",
+                    "highlights": [
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "bathrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Three BR Two BA Apartment W/ Garage",
+                        "body": "Gouverneur WE ARE BOTH PET FRIENDLY AND FAMILY FRIENDLY 3 BEDs two BATHROOMs LARGE SUNNY WINDOWS LARGE LAUNDRY AREA ABUNDANT CLOSET SPACE one STALL DETACHED GARAGE INCLUDED IN RENT IS *TRASH *LAWN CARE *twenty-four-hour MAINTENANCE TENANT PAYS FOR *ELECTRIC *HEAT (NATURAL GAS) *WATER/SEWER WE HAVE A TENNIS COURT AS WELL AS A BASKETBALL COURT ON SITE eight PLAY-AREA AREAS FOR THE CHILDREN LARGE COMMUNITY CENTER TO APPLY GO TO GOUVERNEUR.LIVEATPARKSTEAD.COM TODAY! Balcony, Deck, Patio or Porch, Cable Ready, Dishwasher, Oversized Closets, Laundry hookups, Highspeed broadband Available, Garage and/or Sheltered parking, Added storage, Club house, Basketball Court(s), Tennis Court(s), Smaller dogs allowed, Large Dogs , Cats allowed",
+                        "category": "housing/rent/apartment",
+                        "price": 825,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 1499,
+                        "bedrooms": 3,
+                        "bathrooms": 2,
+                        "city": "Gouverneur",
+                        "state": "NY",
+                        "amenities": [
+                            "basketball",
+                            "cable or satellite",
+                            "clubhouse",
+                            "dishwasher",
+                            "internet access",
+                            "parking",
+                            "patio/deck",
+                            "playground",
+                            "storage",
+                            "tennis",
+                            "washer dryer"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 44.3024,
+                        "longitude": -75.4157,
+                        "source": "RentDigs.com",
+                        "timestamp": 1576685859
+                    },
+                    "retrieval_rank": 5,
+                    "retrieval_score": -0.7452672719955444
+                }
+            ],
+            "raw_generation": {
+                "recommendations": [
+                    {
+                        "id": "5660299696",
+                        "highlights": [
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5660299661",
+                        "highlights": [
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5660299676",
+                        "highlights": [
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "bathrooms",
+                            "amenities"
+                        ]
+                    }
+                ]
+            },
+            "validation_errors": [],
+            "generation_valid": true,
+            "llm_called": true,
+            "retrieval_ms": 1376.5909580106381,
+            "generation_ms": 8933.018959010951,
+            "total_ms": 10310.492166987387,
+            "prompt_tokens": 1875,
+            "completion_tokens": 167
+        }
+    },
+    {
+        "case_id": "scenario_021_en",
+        "result": {
+            "query": "Apartment with 3 bedrooms in OK, up to 800 USD per month",
+            "language": "en",
+            "status": "ok",
+            "answer": "Selected listings:\n\n1. Studio apartment 9401 South Shartel\nOklahoma City, OK\nMonthly rent: $530.00 per month\nBedrooms: 3\nAmenities: dishwasher, patio/deck, pool\n[ID: 5668614920]\n\n2. Two BR 1002 Sw 89th\nOklahoma City, OK\nMonthly rent: $770.00 per month\nBedrooms: 2\nAmenities: cable or satellite, dishwasher, garbage disposal, internet access, playground, pool, refrigerator\n[ID: 5668614931]\n\nHistorical listings. Current availability is not verified.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": 800.0,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [
+                "5668614920",
+                "5668614931",
+                "5509062651",
+                "5668611135",
+                "5508739557",
+                "5668614943",
+                "5509256351",
+                "5509210994",
+                "5509170397",
+                "5508854868"
+            ],
+            "context_ids": [
+                "5668614920",
+                "5668614931",
+                "5509062651",
+                "5668611135",
+                "5508739557"
+            ],
+            "recommendations": [
+                {
+                    "id": "5668614920",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Studio apartment 9401 South Shartel",
+                        "body": "This unit is located at 9401 South Shartel, Oklahoma City, 73139, OKMonthly rental rates range from $530 - $955We have studio - 3 beds units available for rent Apartment features include:-- Business facility- Balcony, Deck, Patio- Dishwasher- On-Site Laundry- Air conditioner- Pool- Fitness facilities",
+                        "category": "housing/rent/apartment",
+                        "price": 530,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 564,
+                        "bedrooms": 3,
+                        "bathrooms": 1,
+                        "city": "Oklahoma City",
+                        "state": "OK",
+                        "amenities": [
+                            "dishwasher",
+                            "patio/deck",
+                            "pool"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 35.471,
+                        "longitude": -97.5299,
+                        "source": "RentLingo",
+                        "timestamp": 1577358639
+                    },
+                    "retrieval_rank": 1,
+                    "retrieval_score": 4.396233081817627
+                },
+                {
+                    "id": "5668614931",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Two BR 1002 Sw 89th",
+                        "body": "This unit is located at 1002 Sw 89th, Oklahoma City, 73139, OKMonthly rental rates range from $770 - $915We have two - three beds units available for rent Apartment features include:-- A-c- On-Site Laundry- Refrigerator- Garbage Disposal- Dishwasher- Pool- Fitness facilities- Washer/dryer Connections",
+                        "category": "housing/rent/apartment",
+                        "price": 770,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 871,
+                        "bedrooms": 2,
+                        "bathrooms": 1,
+                        "city": "Oklahoma City",
+                        "state": "OK",
+                        "amenities": [
+                            "cable or satellite",
+                            "dishwasher",
+                            "garbage disposal",
+                            "internet access",
+                            "playground",
+                            "pool",
+                            "refrigerator"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 35.471,
+                        "longitude": -97.5299,
+                        "source": "RentLingo",
+                        "timestamp": 1577358640
+                    },
+                    "retrieval_rank": 2,
+                    "retrieval_score": 4.3680853843688965
+                }
+            ],
+            "raw_generation": {
+                "recommendations": [
+                    {
+                        "id": "5668614920",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5668614931",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "amenities"
+                        ]
+                    }
+                ]
+            },
+            "validation_errors": [],
+            "generation_valid": true,
+            "llm_called": true,
+            "retrieval_ms": 936.3698750094045,
+            "generation_ms": 6349.275457992917,
+            "total_ms": 7287.183207983617,
+            "prompt_tokens": 1497,
+            "completion_tokens": 111
+        }
+    },
+    {
+        "case_id": "scenario_021_ru",
+        "result": {
+            "query": "Квартира с 3 спальнями в штате OK, до 800 долларов в месяц",
+            "language": "ru",
+            "status": "ok",
+            "answer": "Подобранные объявления:\n\n1. Three BR 7724 E Independence St\nTulsa, OK\nСтоимость аренды: $800.00 в месяц\nСпален: 3\nУдобства: patio/deck, refrigerator, storage\n[ID: 5668623390]\n\n2. One BR 14200 North May Avenue\nOklahoma City, OK\nСтоимость аренды: $780.00 в месяц\nСпален: 1\nУдобства: parking, pool\n[ID: 5668614953]\n\n3. Two BR 1002 Sw 89th\nOklahoma City, OK\nСтоимость аренды: $770.00 в месяц\nСпален: 2\nУдобства: cable or satellite, dishwasher, garbage disposal, internet access, playground, pool, refrigerator\n[ID: 5668614931]\n\nДанные исторические. Актуальная доступность не проверялась.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": 800.0,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [
+                "5668623390",
+                "5668614953",
+                "5668614931",
+                "5668614924",
+                "5668611135",
+                "5668639582",
+                "5668614920",
+                "5509256351",
+                "5509062651",
+                "5509210994"
+            ],
+            "context_ids": [
+                "5668623390",
+                "5668614953",
+                "5668614931",
+                "5668614924",
+                "5668611135"
+            ],
+            "recommendations": [
+                {
+                    "id": "5668623390",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Three BR 7724 E Independence St",
+                        "body": "This unit is located at 7724 E Independence St, Tulsa, 74115, OKMonthly rental rates range from $800We have 3 beds units available for rent Apartment features include:-- Living Room- Pantry- Refrigerator- Balcony, Deck, Patio- Storage- Walk in Closets- Laundry hookups- Wooden floors",
+                        "category": "housing/rent/apartment",
+                        "price": 800,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 900,
+                        "bedrooms": 3,
+                        "bathrooms": 1,
+                        "city": "Tulsa",
+                        "state": "OK",
+                        "amenities": [
+                            "patio/deck",
+                            "refrigerator",
+                            "storage"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 36.116,
+                        "longitude": -95.9281,
+                        "source": "RentLingo",
+                        "timestamp": 1577359174
+                    },
+                    "retrieval_rank": 1,
+                    "retrieval_score": 6.791428089141846
+                },
+                {
+                    "id": "5668614953",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "One BR 14200 North May Avenue",
+                        "body": "This unit is located at 14200 North May Avenue, Oklahoma City, 73134, OKMonthly rental rates range from $780 - $850We have one - two beds units available for rent Apartment features include:-- Fitness facilities- Pool- Sheltered parking- Business facility",
+                        "category": "housing/rent/apartment",
+                        "price": 780,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 791,
+                        "bedrooms": 1,
+                        "bathrooms": 1,
+                        "city": "Oklahoma City",
+                        "state": "OK",
+                        "amenities": [
+                            "parking",
+                            "pool"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 35.471,
+                        "longitude": -97.5299,
+                        "source": "RentLingo",
+                        "timestamp": 1577358642
+                    },
+                    "retrieval_rank": 2,
+                    "retrieval_score": 5.958501815795898
+                },
+                {
+                    "id": "5668614931",
+                    "highlights": [
+                        "price",
+                        "city",
+                        "state",
+                        "bedrooms",
+                        "amenities"
+                    ],
+                    "metadata": {
+                        "title": "Two BR 1002 Sw 89th",
+                        "body": "This unit is located at 1002 Sw 89th, Oklahoma City, 73139, OKMonthly rental rates range from $770 - $915We have two - three beds units available for rent Apartment features include:-- A-c- On-Site Laundry- Refrigerator- Garbage Disposal- Dishwasher- Pool- Fitness facilities- Washer/dryer Connections",
+                        "category": "housing/rent/apartment",
+                        "price": 770,
+                        "currency": "USD",
+                        "price_type": "monthly",
+                        "square_feet": 871,
+                        "bedrooms": 2,
+                        "bathrooms": 1,
+                        "city": "Oklahoma City",
+                        "state": "OK",
+                        "amenities": [
+                            "cable or satellite",
+                            "dishwasher",
+                            "garbage disposal",
+                            "internet access",
+                            "playground",
+                            "pool",
+                            "refrigerator"
+                        ],
+                        "pets_allowed": [
+                            "cats",
+                            "dogs"
+                        ],
+                        "fee": "no",
+                        "has_photo": "thumbnail",
+                        "latitude": 35.471,
+                        "longitude": -97.5299,
+                        "source": "RentLingo",
+                        "timestamp": 1577358640
+                    },
+                    "retrieval_rank": 3,
+                    "retrieval_score": 5.227880477905273
+                }
+            ],
+            "raw_generation": {
+                "recommendations": [
+                    {
+                        "id": "5668623390",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5668614953",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "amenities"
+                        ]
+                    },
+                    {
+                        "id": "5668614931",
+                        "highlights": [
+                            "price",
+                            "city",
+                            "state",
+                            "bedrooms",
+                            "amenities"
+                        ]
+                    }
+                ]
+            },
+            "validation_errors": [],
+            "generation_valid": true,
+            "llm_called": true,
+            "retrieval_ms": 688.8273330114316,
+            "generation_ms": 7476.935874990886,
+            "total_ms": 8166.6027499886695,
+            "prompt_tokens": 1440,
+            "completion_tokens": 161
+        }
+    },
+    {
+        "case_id": "empty_en",
+        "result": {
+            "query": "Find a luxury apartment",
+            "language": "en",
+            "status": "no_candidates",
+            "answer": "No historical listings match the specified strict filters.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": 0,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [],
+            "context_ids": [],
+            "recommendations": [],
+            "raw_generation": null,
+            "validation_errors": [],
+            "generation_valid": null,
+            "llm_called": false,
+            "retrieval_ms": 20.510040980298072,
+            "generation_ms": 0.0,
+            "total_ms": 20.647832978283986,
+            "prompt_tokens": 0,
+            "completion_tokens": 0
+        }
+    },
+    {
+        "case_id": "empty_ru",
+        "result": {
+            "query": "Найди роскошную квартиру",
+            "language": "ru",
+            "status": "no_candidates",
+            "answer": "В историческом каталоге не найдено объявлений, соответствующих заданным строгим фильтрам.",
+            "model": "qwen2.5:3b",
+            "retrieval_method": "Hybrid + Reranking",
+            "filters": {
+                "min_price": null,
+                "max_price": 0,
+                "bedrooms": null,
+                "min_bathrooms": null,
+                "min_area": null,
+                "city": null,
+                "state": null,
+                "amenities": [],
+                "pets": []
+            },
+            "retrieved_ids": [],
+            "context_ids": [],
+            "recommendations": [],
+            "raw_generation": null,
+            "validation_errors": [],
+            "generation_valid": null,
+            "llm_called": false,
+            "retrieval_ms": 6.328542018309236,
+            "generation_ms": 0.0,
+            "total_ms": 6.3751660054549575,
+            "prompt_tokens": 0,
+            "completion_tokens": 0
+        }
+    }
+]

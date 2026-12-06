@@ -1,0 +1,11 @@
+case_id,query,language,family,expected_empty,status,execution_success,relevant_count,context_count,recommendations_count,answer_returned,context_hit,context_recall,answer_precision,answer_hit,citation_validity,filter_compliance,generation_valid,validation_errors_count,empty_correct,llm_called,retrieval_ms,generation_ms,total_ms,error
+scenario_003_en,"Apartment with 2 bedrooms in Chevy Chase, MD",en,city_bedrooms,False,ok,True,5,5,2,True,1.0,1.0,1.0,1.0,1.0,1.0,True,0,,True,1359.1028750233818,7734.042541997042,9095.499457995174,
+scenario_003_ru,"Квартира с 2 спальнями в городе Chevy Chase, штат MD",ru,city_bedrooms,False,ok,True,5,5,2,True,1.0,1.0,1.0,1.0,1.0,1.0,True,0,,True,1649.5269580045715,6617.062459001318,8267.51616699039,
+scenario_009_en,Apartment in NY with storage,en,state_amenity,False,ok,True,12,5,3,True,1.0,0.16666666666666666,0.3333333333333333,1.0,1.0,1.0,True,0,,True,2500.790624995716,7712.800624984084,10214.445625024382,
+scenario_009_ru,Квартира в штате NY: место для хранения,ru,state_amenity,False,ok,True,12,5,3,True,1.0,0.16666666666666666,0.6666666666666666,1.0,1.0,1.0,True,0,,True,1008.730083995033,8490.188000025228,9500.034708995372,
+scenario_015_en,"Apartment with tennis, dogs allowed",en,amenity_pet,False,ok,True,293,5,3,True,1.0,0.013651877133105802,1.0,1.0,1.0,1.0,True,0,,True,1039.798999991035,8239.548459008802,9280.575291981222,
+scenario_015_ru,"Квартира: теннисный корт, разрешено проживание с собаками",ru,amenity_pet,False,ok,True,293,5,3,True,1.0,0.010238907849829351,1.0,1.0,1.0,1.0,True,0,,True,1376.5909580106381,8933.018959010951,10310.492166987387,
+scenario_021_en,"Apartment with 3 bedrooms in OK, up to 800 USD per month",en,state_budget_bedrooms,False,ok,True,5,5,2,True,1.0,0.2,0.5,1.0,1.0,1.0,True,0,,True,936.3698750094045,6349.275457992917,7287.183207983617,
+scenario_021_ru,"Квартира с 3 спальнями в штате OK, до 800 долларов в месяц",ru,state_budget_bedrooms,False,ok,True,5,5,3,True,1.0,0.2,0.3333333333333333,1.0,1.0,1.0,True,0,,True,688.8273330114316,7476.935874990886,8166.6027499886695,
+empty_en,Find a luxury apartment,en,impossible_budget,True,no_candidates,True,0,0,0,False,,,,,,,,0,1.0,False,20.510040980298072,0.0,20.647832978283986,
+empty_ru,Найди роскошную квартиру,ru,impossible_budget,True,no_candidates,True,0,0,0,False,,,,,,,,0,1.0,False,6.328542018309236,0.0,6.3751660054549575,

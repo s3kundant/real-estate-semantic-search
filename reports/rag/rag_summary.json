@@ -1,0 +1,22 @@
+{
+    "model": "qwen2.5:3b",
+    "retrieval_method": "Hybrid + Reranking",
+    "cases_count": 10,
+    "positive_cases": 8,
+    "negative_cases": 2,
+    "execution_success_rate": 1.0,
+    "context_hit_rate": 1.0,
+    "mean_context_recall": 0.3446530147895336,
+    "answer_rate": 1.0,
+    "answer_hit_rate": 1.0,
+    "answered_cases": 8,
+    "mean_answer_precision_on_answered": 0.7291666666666666,
+    "citation_validity_on_answered": 1.0,
+    "filter_compliance_on_answered": 1.0,
+    "generation_validity_on_completed_calls": 1.0,
+    "no_result_accuracy": 1.0,
+    "mean_retrieval_ms": 1058.657629103982,
+    "mean_generation_ms": 7694.109047126403,
+    "mean_total_ms": 7214.937237492995,
+    "benchmark_sha256": "e47a5109609e0fa659a839f8adc721263036d3ff040d8b409c98661d7adfd4e9"
+}
