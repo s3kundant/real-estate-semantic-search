@@ -1,0 +1,28 @@
+{
+    "algorithm": "Semantic Search",
+    "model": "intfloat/multilingual-e5-small",
+    "device": "mps",
+    "batch_size": 16,
+    "documents_count": 9998,
+    "embedding_dimension": 384,
+    "embedding_shape": [
+        9998,
+        384
+    ],
+    "embedding_dtype": "float32",
+    "max_sequence_length": 512,
+    "normalized": true,
+    "mean_vector_norm": 1.0,
+    "min_vector_norm": 0.9999998807907104,
+    "max_vector_norm": 1.0000001192092896,
+    "index_type": "IndexFlatIP",
+    "similarity": "cosine",
+    "embedding_time_seconds": 71.72285345901037,
+    "index_build_time_seconds": 0.005093874991871417,
+    "embeddings_per_second": 139.39768871178362,
+    "embeddings_size_bytes": 15357056,
+    "index_size_bytes": 15356973,
+    "documents_sha256": "02ab1a9e3a4725ffb60a976a1345972d524fd4b072e37f13368d8df38a6de6e7",
+    "index_sha256": "a945b3cd3c9b9e48d8678ed4ab8b92aa87db8fbf3101df696d409af3e1802119",
+    "embeddings_sha256": "331e34ddf7eaf59774bcb4c826197a0c38e06376541324e9367e8c782bffd98d"
+}

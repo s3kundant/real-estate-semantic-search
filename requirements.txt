@@ -10,3 +10,6 @@ python-dotenv
 jupyter
 pytest
 joblib
+torch
+sentence-transformers
+faiss-cpu
