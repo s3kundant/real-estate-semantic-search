@@ -1,4 +1,3 @@
-
 numpy
 pandas
 matplotlib
@@ -11,5 +10,7 @@ jupyter
 pytest
 joblib
 torch
+transformers
 sentence-transformers
+sentencepiece
 faiss-cpu
