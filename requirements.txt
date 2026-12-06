@@ -14,3 +14,8 @@ transformers
 sentence-transformers
 sentencepiece
 faiss-cpu
+fastapi
+uvicorn
+pydantic>=2
+streamlit
+httpx
