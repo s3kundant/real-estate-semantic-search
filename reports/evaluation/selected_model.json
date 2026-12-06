@@ -1,0 +1,10 @@
+{
+    "model": "Hybrid + Reranking",
+    "selection_split": "dev",
+    "primary_metric": "ndcg_at_10",
+    "dev_ndcg_at_10": 0.515403064938986,
+    "candidate_k": 20,
+    "rerank_k": 20,
+    "top_k": 10,
+    "benchmark_sha256": "e47a5109609e0fa659a839f8adc721263036d3ff040d8b409c98661d7adfd4e9"
+}
